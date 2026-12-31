@@ -28,7 +28,7 @@ RATIOS = {"train": 0.70, "val": 0.15, "test": 0.15}
 IMAGE_TYPES = {".jpg", ".jpeg", ".png"}
 
 # For photos without a leaf ID (camera frame numbers)
-BLOCK = 20  # group size
+BLOCK = 60  # group size
 GAP = 10    # minimum distance between photos of different sets
 
 # Which photo shows which leaf. Published by the PlantVillage authors;
