@@ -1,0 +1,4 @@
+model,best_epoch,val_loss,val_accuracy,val_macro_f1,training_minutes
+baseline,7,0.2229,0.946,0.9273,31
+version_a,9,0.0943,0.9835,0.9748,38
+version_b,8,0.1228,0.973,0.9633,33
