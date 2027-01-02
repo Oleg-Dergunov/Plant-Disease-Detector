@@ -28,7 +28,10 @@ def upload():
         return render_template("index.html", error="Only JPG and PNG photos are allowed.")
 
     try:
-        image = Image.open(file.stream).convert("RGB")
+        image = Image.open(file.stream)
+        image.load()  # reads the whole file, so a truncated image fails here
+    except Image.DecompressionBombError:
+        return render_template("index.html", error="This image's resolution is too large.")
     except (UnidentifiedImageError, OSError):
         return render_template("index.html", error="This file is not a valid image.")
 
@@ -45,4 +48,4 @@ def upload():
 
 @main.app_errorhandler(413)
 def file_too_large(error):
-    return render_template("index.html", error="The photo is too large (max 5 MB)."), 413
+    return render_template("index.html", error="The photo is too large (max 10 MB)."), 413

@@ -5,7 +5,7 @@ from .extensions import db
 
 def create_app():
     app = Flask(__name__)
-    app.config["MAX_CONTENT_LENGTH"] = 5 * 1024 * 1024  # 5 MB max upload
+    app.config["MAX_CONTENT_LENGTH"] = 10 * 1024 * 1024  # 10 MB max upload
     app.config["SQLALCHEMY_DATABASE_URI"] = "sqlite:///plant_detector.db"
 
     db.init_app(app)
