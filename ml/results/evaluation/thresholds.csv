@@ -1,0 +1,4 @@
+model,threshold,val_accuracy,val_accuracy_in_training,val_accepted,val_accuracy_when_accepted
+baseline,0.734,0.9460,0.9460,0.9500,0.9688
+version_a,0.973,0.9835,0.9835,0.9502,0.9959
+version_b,0.907,0.9730,0.9730,0.9502,0.9900

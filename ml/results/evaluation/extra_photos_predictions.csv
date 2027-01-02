@@ -1,0 +1,1087 @@
+model,set,photo,true,predicted,confidence
+baseline,field,1,Apple___Apple_scab,Strawberry___Leaf_scorch,0.8413
+baseline,field,2,Apple___Apple_scab,Potato___Late_blight,0.8885
+baseline,field,3,Apple___Apple_scab,Tomato___Late_blight,0.5402
+baseline,field,4,Apple___Apple_scab,Strawberry___Leaf_scorch,0.9158
+baseline,field,5,Apple___Apple_scab,Apple___Apple_scab,0.7599
+baseline,field,6,Apple___Apple_scab,Peach___Bacterial_spot,0.4053
+baseline,field,7,Apple___Cedar_apple_rust,Apple___Cedar_apple_rust,0.7969
+baseline,field,8,Apple___Cedar_apple_rust,Apple___Black_rot,0.9973
+baseline,field,9,Apple___Cedar_apple_rust,Apple___Cedar_apple_rust,0.6395
+baseline,field,10,Apple___Cedar_apple_rust,Potato___Early_blight,0.8971
+baseline,field,11,Apple___Cedar_apple_rust,Tomato___Septoria_leaf_spot,0.4557
+baseline,field,12,Apple___Cedar_apple_rust,Apple___Cedar_apple_rust,0.9876
+baseline,field,13,Apple___healthy,Blueberry___healthy,0.5203
+baseline,field,14,Apple___healthy,Apple___healthy,0.3836
+baseline,field,15,Apple___healthy,"Pepper,_bell___healthy",0.9648
+baseline,field,16,Apple___healthy,"Pepper,_bell___Bacterial_spot",0.7282
+baseline,field,17,Apple___healthy,Blueberry___healthy,0.4042
+baseline,field,18,Apple___healthy,Grape___Black_rot,0.7302
+baseline,field,19,Blueberry___healthy,Tomato___Late_blight,0.9655
+baseline,field,20,Blueberry___healthy,Blueberry___healthy,0.6883
+baseline,field,21,Blueberry___healthy,Potato___Late_blight,0.5470
+baseline,field,22,Blueberry___healthy,Apple___Apple_scab,0.7772
+baseline,field,23,Blueberry___healthy,Strawberry___Leaf_scorch,0.5681
+baseline,field,24,Blueberry___healthy,"Pepper,_bell___Bacterial_spot",0.9254
+baseline,field,25,Cherry_(including_sour)___healthy,Apple___healthy,0.7989
+baseline,field,26,Cherry_(including_sour)___healthy,"Pepper,_bell___Bacterial_spot",0.7837
+baseline,field,27,Cherry_(including_sour)___healthy,Corn_(maize)___Common_rust_,0.6052
+baseline,field,28,Cherry_(including_sour)___healthy,Raspberry___healthy,0.9999
+baseline,field,29,Cherry_(including_sour)___healthy,Apple___Apple_scab,0.6653
+baseline,field,30,Cherry_(including_sour)___healthy,Strawberry___Leaf_scorch,0.9590
+baseline,field,31,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Northern_Leaf_Blight,0.7724
+baseline,field,32,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9461
+baseline,field,33,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___healthy,0.8157
+baseline,field,34,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Orange___Haunglongbing_(Citrus_greening),0.6013
+baseline,field,35,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.5513
+baseline,field,36,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Northern_Leaf_Blight,0.8653
+baseline,field,37,Corn_(maize)___Common_rust_,Corn_(maize)___Northern_Leaf_Blight,0.9782
+baseline,field,38,Corn_(maize)___Common_rust_,Corn_(maize)___Northern_Leaf_Blight,0.9004
+baseline,field,39,Corn_(maize)___Common_rust_,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.8793
+baseline,field,40,Corn_(maize)___Common_rust_,Corn_(maize)___Common_rust_,0.7744
+baseline,field,41,Corn_(maize)___Common_rust_,Corn_(maize)___Northern_Leaf_Blight,0.8788
+baseline,field,42,Corn_(maize)___Common_rust_,Strawberry___Leaf_scorch,0.4696
+baseline,field,43,Corn_(maize)___Northern_Leaf_Blight,Corn_(maize)___Northern_Leaf_Blight,0.9936
+baseline,field,44,Corn_(maize)___Northern_Leaf_Blight,Corn_(maize)___Northern_Leaf_Blight,0.7644
+baseline,field,45,Corn_(maize)___Northern_Leaf_Blight,Corn_(maize)___healthy,0.8886
+baseline,field,46,Corn_(maize)___Northern_Leaf_Blight,Corn_(maize)___Northern_Leaf_Blight,0.9996
+baseline,field,47,Corn_(maize)___Northern_Leaf_Blight,Peach___Bacterial_spot,0.5220
+baseline,field,48,Corn_(maize)___Northern_Leaf_Blight,Corn_(maize)___healthy,0.9755
+baseline,field,49,Grape___Black_rot,Tomato___Septoria_leaf_spot,0.9895
+baseline,field,50,Grape___Black_rot,Grape___Esca_(Black_Measles),0.5552
+baseline,field,51,Grape___Black_rot,Grape___Black_rot,0.9945
+baseline,field,52,Grape___Black_rot,Apple___Cedar_apple_rust,0.6316
+baseline,field,53,Grape___Black_rot,Grape___Esca_(Black_Measles),0.6412
+baseline,field,54,Grape___Black_rot,Grape___Black_rot,0.9944
+baseline,field,55,Grape___healthy,Grape___healthy,0.9450
+baseline,field,56,Grape___healthy,Apple___Cedar_apple_rust,0.6040
+baseline,field,57,Grape___healthy,Grape___healthy,0.7441
+baseline,field,58,Grape___healthy,Potato___Early_blight,0.4097
+baseline,field,59,Grape___healthy,Grape___healthy,0.7669
+baseline,field,60,Grape___healthy,Grape___Black_rot,0.7443
+baseline,field,61,Peach___healthy,Tomato___Late_blight,0.4140
+baseline,field,62,Peach___healthy,Orange___Haunglongbing_(Citrus_greening),0.6659
+baseline,field,63,Peach___healthy,Tomato___Early_blight,0.8150
+baseline,field,64,Peach___healthy,Corn_(maize)___healthy,0.9202
+baseline,field,65,Peach___healthy,Corn_(maize)___healthy,0.6491
+baseline,field,66,Peach___healthy,"Pepper,_bell___healthy",0.3002
+baseline,field,67,"Pepper,_bell___Bacterial_spot",Potato___Early_blight,0.9969
+baseline,field,68,"Pepper,_bell___Bacterial_spot","Pepper,_bell___Bacterial_spot",0.9493
+baseline,field,69,"Pepper,_bell___Bacterial_spot","Pepper,_bell___Bacterial_spot",0.9986
+baseline,field,70,"Pepper,_bell___Bacterial_spot","Pepper,_bell___Bacterial_spot",0.9887
+baseline,field,71,"Pepper,_bell___Bacterial_spot",Orange___Haunglongbing_(Citrus_greening),0.5814
+baseline,field,72,"Pepper,_bell___Bacterial_spot","Pepper,_bell___Bacterial_spot",0.9986
+baseline,field,73,"Pepper,_bell___healthy","Pepper,_bell___healthy",0.7831
+baseline,field,74,"Pepper,_bell___healthy","Pepper,_bell___Bacterial_spot",0.9902
+baseline,field,75,"Pepper,_bell___healthy",Peach___Bacterial_spot,0.6934
+baseline,field,76,"Pepper,_bell___healthy",Orange___Haunglongbing_(Citrus_greening),0.5286
+baseline,field,77,"Pepper,_bell___healthy","Pepper,_bell___healthy",0.9685
+baseline,field,78,"Pepper,_bell___healthy",Tomato___Early_blight,0.9997
+baseline,field,79,Potato___Early_blight,Potato___Early_blight,0.9898
+baseline,field,80,Potato___Early_blight,Potato___Early_blight,0.9992
+baseline,field,81,Potato___Early_blight,Tomato___Late_blight,0.9987
+baseline,field,82,Potato___Early_blight,Tomato___Late_blight,0.3836
+baseline,field,83,Potato___Early_blight,Peach___Bacterial_spot,0.9909
+baseline,field,84,Potato___Early_blight,Tomato___Septoria_leaf_spot,0.9532
+baseline,field,85,Potato___Late_blight,Potato___Late_blight,0.9839
+baseline,field,86,Potato___Late_blight,Potato___Late_blight,0.8510
+baseline,field,87,Potato___Late_blight,Potato___Late_blight,0.9965
+baseline,field,88,Potato___Late_blight,Potato___Late_blight,0.5475
+baseline,field,89,Potato___Late_blight,Potato___Late_blight,0.9999
+baseline,field,90,Potato___Late_blight,"Pepper,_bell___Bacterial_spot",0.3363
+baseline,field,91,Raspberry___healthy,Tomato___Early_blight,0.3194
+baseline,field,92,Raspberry___healthy,Raspberry___healthy,1.0000
+baseline,field,93,Raspberry___healthy,Raspberry___healthy,0.9991
+baseline,field,94,Raspberry___healthy,Strawberry___Leaf_scorch,0.9310
+baseline,field,95,Raspberry___healthy,Raspberry___healthy,0.9845
+baseline,field,96,Raspberry___healthy,Raspberry___healthy,0.7052
+baseline,field,97,Soybean___healthy,Potato___Early_blight,0.9485
+baseline,field,98,Soybean___healthy,Potato___Early_blight,0.9788
+baseline,field,99,Soybean___healthy,"Pepper,_bell___healthy",0.4603
+baseline,field,100,Soybean___healthy,"Pepper,_bell___Bacterial_spot",0.4663
+baseline,field,101,Soybean___healthy,Corn_(maize)___healthy,0.6554
+baseline,field,102,Soybean___healthy,Tomato___Late_blight,0.6007
+baseline,field,103,Squash___Powdery_mildew,Grape___Black_rot,0.6378
+baseline,field,104,Squash___Powdery_mildew,Squash___Powdery_mildew,0.7446
+baseline,field,105,Squash___Powdery_mildew,Grape___Black_rot,0.9703
+baseline,field,106,Squash___Powdery_mildew,Tomato___healthy,0.8002
+baseline,field,107,Squash___Powdery_mildew,Tomato___Early_blight,0.8698
+baseline,field,108,Squash___Powdery_mildew,Grape___Black_rot,0.9268
+baseline,field,109,Strawberry___healthy,Strawberry___Leaf_scorch,0.8786
+baseline,field,110,Strawberry___healthy,Raspberry___healthy,0.8804
+baseline,field,111,Strawberry___healthy,Raspberry___healthy,0.9608
+baseline,field,112,Strawberry___healthy,Strawberry___Leaf_scorch,0.8573
+baseline,field,113,Strawberry___healthy,Raspberry___healthy,0.7174
+baseline,field,114,Strawberry___healthy,Strawberry___healthy,0.8311
+baseline,field,115,Tomato___Bacterial_spot,Tomato___Early_blight,0.9623
+baseline,field,116,Tomato___Bacterial_spot,Grape___Black_rot,0.9441
+baseline,field,117,Tomato___Bacterial_spot,Grape___Black_rot,0.9099
+baseline,field,118,Tomato___Bacterial_spot,Tomato___Septoria_leaf_spot,0.8348
+baseline,field,119,Tomato___Bacterial_spot,Tomato___Late_blight,0.6575
+baseline,field,120,Tomato___Bacterial_spot,"Pepper,_bell___Bacterial_spot",0.7324
+baseline,field,121,Tomato___Early_blight,Potato___Late_blight,0.7230
+baseline,field,122,Tomato___Early_blight,Tomato___Early_blight,0.4258
+baseline,field,123,Tomato___Early_blight,"Pepper,_bell___Bacterial_spot",0.3868
+baseline,field,124,Tomato___Early_blight,Tomato___Septoria_leaf_spot,0.6038
+baseline,field,125,Tomato___Early_blight,Tomato___Early_blight,0.9996
+baseline,field,126,Tomato___Early_blight,Tomato___Early_blight,0.4294
+baseline,field,127,Tomato___Late_blight,Tomato___Early_blight,0.6567
+baseline,field,128,Tomato___Late_blight,Tomato___Septoria_leaf_spot,0.9317
+baseline,field,129,Tomato___Late_blight,Tomato___Late_blight,0.8302
+baseline,field,130,Tomato___Late_blight,Potato___Late_blight,0.9861
+baseline,field,131,Tomato___Late_blight,Tomato___Late_blight,0.7927
+baseline,field,132,Tomato___Late_blight,Tomato___Late_blight,0.9739
+baseline,field,133,Tomato___Leaf_Mold,Tomato___Late_blight,0.9716
+baseline,field,134,Tomato___Leaf_Mold,Tomato___Late_blight,0.9441
+baseline,field,135,Tomato___Leaf_Mold,"Pepper,_bell___healthy",0.9307
+baseline,field,136,Tomato___Leaf_Mold,Tomato___Late_blight,0.9835
+baseline,field,137,Tomato___Leaf_Mold,Tomato___Late_blight,0.9505
+baseline,field,138,Tomato___Leaf_Mold,Tomato___Early_blight,0.5947
+baseline,field,139,Tomato___Septoria_leaf_spot,"Pepper,_bell___Bacterial_spot",0.9724
+baseline,field,140,Tomato___Septoria_leaf_spot,Potato___Early_blight,0.8746
+baseline,field,141,Tomato___Septoria_leaf_spot,Tomato___Septoria_leaf_spot,0.8471
+baseline,field,142,Tomato___Septoria_leaf_spot,Potato___Early_blight,0.3135
+baseline,field,143,Tomato___Septoria_leaf_spot,Potato___Early_blight,1.0000
+baseline,field,144,Tomato___Septoria_leaf_spot,Tomato___Septoria_leaf_spot,0.6413
+baseline,field,145,Tomato___Tomato_Yellow_Leaf_Curl_Virus,Grape___Black_rot,0.8538
+baseline,field,146,Tomato___Tomato_Yellow_Leaf_Curl_Virus,Raspberry___healthy,0.9958
+baseline,field,147,Tomato___Tomato_Yellow_Leaf_Curl_Virus,Corn_(maize)___healthy,0.5245
+baseline,field,148,Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato___Target_Spot,0.8068
+baseline,field,149,Tomato___Tomato_Yellow_Leaf_Curl_Virus,Squash___Powdery_mildew,0.3034
+baseline,field,150,Tomato___Tomato_Yellow_Leaf_Curl_Virus,Grape___Black_rot,0.4984
+baseline,field,151,Tomato___Tomato_mosaic_virus,Tomato___healthy,0.8673
+baseline,field,152,Tomato___Tomato_mosaic_virus,Tomato___Target_Spot,0.3796
+baseline,field,153,Tomato___Tomato_mosaic_virus,Grape___Black_rot,0.9937
+baseline,field,154,Tomato___Tomato_mosaic_virus,Tomato___Leaf_Mold,0.9849
+baseline,field,155,Tomato___Tomato_mosaic_virus,Grape___Black_rot,0.9606
+baseline,field,156,Tomato___Tomato_mosaic_virus,Squash___Powdery_mildew,0.6111
+baseline,field,157,Tomato___healthy,Tomato___healthy,0.6313
+baseline,field,158,Tomato___healthy,Tomato___Early_blight,0.6545
+baseline,field,159,Tomato___healthy,"Pepper,_bell___healthy",0.3815
+baseline,field,160,Tomato___healthy,Grape___Black_rot,0.6509
+baseline,field,161,Tomato___healthy,"Pepper,_bell___healthy",0.3927
+baseline,field,162,Tomato___healthy,Squash___Powdery_mildew,0.5541
+baseline,out_of_scope,1,Salix bebbiana,Corn_(maize)___healthy,0.4317
+baseline,out_of_scope,2,Mazus miquelii,Tomato___Early_blight,0.5407
+baseline,out_of_scope,3,Apium prostratum,"Pepper,_bell___Bacterial_spot",0.9968
+baseline,out_of_scope,4,Acer platanoides,Strawberry___Leaf_scorch,0.6543
+baseline,out_of_scope,5,Ficaria verna,Tomato___Late_blight,0.9987
+baseline,out_of_scope,6,Lindera benzoin,Peach___Bacterial_spot,0.8482
+baseline,out_of_scope,7,Viburnum sieboldii,Tomato___Septoria_leaf_spot,0.7837
+baseline,out_of_scope,8,Geranium robertianum,Strawberry___Leaf_scorch,0.6775
+baseline,out_of_scope,9,Betonica officinalis,Grape___Black_rot,0.8971
+baseline,out_of_scope,10,Causonis japonica,Tomato___Early_blight,0.3334
+baseline,out_of_scope,11,Viola arvensis,Tomato___Leaf_Mold,0.3704
+baseline,out_of_scope,12,Elaeagnus umbellata,Strawberry___Leaf_scorch,0.8457
+baseline,out_of_scope,13,Eurybia radulina,Strawberry___healthy,0.6806
+baseline,out_of_scope,14,Frangula alnus,Tomato___Early_blight,0.9040
+baseline,out_of_scope,15,Trifolium repens,Strawberry___healthy,0.7437
+baseline,out_of_scope,16,Rhododendron periclymenoides,Cherry_(including_sour)___healthy,0.3908
+baseline,out_of_scope,17,Asarum arifolium,Tomato___Late_blight,0.9515
+baseline,out_of_scope,18,Lamium album,Tomato___Target_Spot,0.9298
+baseline,out_of_scope,19,Ilex opaca,Grape___Black_rot,0.2791
+baseline,out_of_scope,20,Pistacia lentiscus,Tomato___Early_blight,0.6768
+baseline,out_of_scope,21,Arum italicum,Tomato___Early_blight,0.5233
+baseline,out_of_scope,22,Rumex obtusifolius,Tomato___Early_blight,0.9723
+baseline,out_of_scope,23,Arisaema triphyllum,Corn_(maize)___healthy,0.9320
+baseline,out_of_scope,24,Quercus mongolica,Tomato___Early_blight,0.9894
+baseline,out_of_scope,25,Euphorbia commutata,"Pepper,_bell___Bacterial_spot",0.5898
+baseline,out_of_scope,26,Ailanthus altissima,Apple___Black_rot,0.4357
+baseline,out_of_scope,27,Mitchella repens,Tomato___Late_blight,0.9989
+baseline,out_of_scope,28,Coleus barbatus,Strawberry___Leaf_scorch,0.9375
+baseline,out_of_scope,29,Apocynum cannabinum,Orange___Haunglongbing_(Citrus_greening),0.5293
+baseline,out_of_scope,30,Rhus virens,"Pepper,_bell___Bacterial_spot",0.7690
+baseline,out_of_scope,31,Plantago coronopus,Tomato___Early_blight,0.7998
+baseline,out_of_scope,32,Maianthemum canadense,Tomato___Late_blight,0.4288
+baseline,out_of_scope,33,Pennantia corymbosa,Cherry_(including_sour)___Powdery_mildew,0.9409
+baseline,out_of_scope,34,Capsella bursa-pastoris,Tomato___Early_blight,0.8306
+baseline,out_of_scope,35,Corylus avellana,Strawberry___Leaf_scorch,0.6441
+baseline,out_of_scope,36,Mallotus japonicus,Cherry_(including_sour)___Powdery_mildew,0.7985
+baseline,out_of_scope,37,Argentina anserina,Tomato___Early_blight,0.5188
+baseline,out_of_scope,38,Medeola virginiana,Strawberry___Leaf_scorch,0.7971
+baseline,out_of_scope,39,Paris quadrifolia,Tomato___Target_Spot,0.5928
+baseline,out_of_scope,40,Croton fruticulosus,Tomato___Late_blight,0.4345
+baseline,out_of_scope,41,Veronica persica,Tomato___Septoria_leaf_spot,0.6975
+baseline,out_of_scope,42,Hydrocotyle tripartita,Apple___Black_rot,0.8258
+baseline,out_of_scope,43,Searsia lucida,Cherry_(including_sour)___healthy,0.7084
+baseline,out_of_scope,44,Apocynum venetum,Tomato___Late_blight,0.6923
+baseline,out_of_scope,45,Toxicodendron rydbergii,Peach___Bacterial_spot,0.9054
+baseline,out_of_scope,46,Koelreuteria paniculata,Apple___Cedar_apple_rust,0.6958
+baseline,out_of_scope,47,Toxicodendron radicans,Grape___Black_rot,0.6601
+baseline,out_of_scope,48,Prunella vulgaris,Strawberry___Leaf_scorch,0.8329
+baseline,out_of_scope,49,Maytenus procumbens,Tomato___Late_blight,0.6271
+baseline,out_of_scope,50,Platanus occidentalis,Grape___Black_rot,0.9901
+baseline,out_of_scope,51,Acalypha indica,Tomato___Early_blight,0.3244
+baseline,out_of_scope,52,Juglans nigra,Tomato___Late_blight,0.7497
+baseline,out_of_scope,53,Geranium lucidum,Grape___Black_rot,0.9935
+baseline,out_of_scope,54,Myrica gale,Peach___Bacterial_spot,0.8521
+baseline,out_of_scope,55,Brunnera macrophylla,Grape___Black_rot,0.5389
+baseline,out_of_scope,56,Acer negundo,Apple___Cedar_apple_rust,0.5567
+baseline,out_of_scope,57,Toxicodendron diversilobum,Tomato___healthy,0.9995
+baseline,out_of_scope,58,Urtica urens,Grape___Black_rot,0.9694
+baseline,out_of_scope,59,Cynanchum laeve,Tomato___healthy,0.8310
+baseline,out_of_scope,60,Lamium galeobdolon,Grape___Black_rot,0.9969
+baseline,out_of_scope,61,Ribes cereum,Apple___Black_rot,0.4979
+baseline,out_of_scope,62,Ribes glandulosum,Tomato___Septoria_leaf_spot,0.4763
+baseline,out_of_scope,63,Oxalis purpurea,Apple___Black_rot,0.9018
+baseline,out_of_scope,64,Claytonia perfoliata,Corn_(maize)___healthy,0.9144
+baseline,out_of_scope,65,Chimaphila maculata,Apple___Cedar_apple_rust,0.8407
+baseline,out_of_scope,66,Potentilla recta,Raspberry___healthy,0.6870
+baseline,out_of_scope,67,Arctostaphylos crustacea,Tomato___Septoria_leaf_spot,0.3949
+baseline,out_of_scope,68,Nandina domestica,Grape___Black_rot,0.5114
+baseline,out_of_scope,69,Plantago major,Tomato___Early_blight,0.7410
+baseline,out_of_scope,70,Perilla frutescens,Tomato___Early_blight,0.9462
+baseline,out_of_scope,71,Geum macrophyllum,Tomato___Early_blight,0.7793
+baseline,out_of_scope,72,Pseudopanax arboreus,Tomato___Early_blight,0.6386
+baseline,out_of_scope,73,Salix planifolia,"Pepper,_bell___Bacterial_spot",0.9056
+baseline,out_of_scope,74,Berberis thunbergii,Strawberry___Leaf_scorch,0.9150
+baseline,out_of_scope,75,Aquilegia canadensis,Grape___Esca_(Black_Measles),0.8184
+baseline,out_of_scope,76,Pueraria montana,Strawberry___Leaf_scorch,0.5014
+baseline,out_of_scope,77,Lilium auratum,Grape___Esca_(Black_Measles),0.9167
+baseline,out_of_scope,78,Euphorbia lathyris,Tomato___Early_blight,0.9860
+baseline,out_of_scope,79,Acer pseudoplatanus,Grape___Black_rot,0.9983
+baseline,out_of_scope,80,Oxalis acetosella,Apple___Black_rot,0.4971
+baseline,out_of_scope,81,Fagus grandifolia,Apple___Apple_scab,0.6561
+baseline,out_of_scope,82,Lycopus europaeus,"Pepper,_bell___Bacterial_spot",0.9932
+baseline,out_of_scope,83,Scutellaria lateriflora,Tomato___Late_blight,0.7295
+baseline,out_of_scope,84,Chamaenerion angustifolium,Peach___Bacterial_spot,0.9242
+baseline,out_of_scope,85,Erechtites hieraciifolius,Corn_(maize)___healthy,0.5612
+baseline,out_of_scope,86,Clintonia uniflora,Cherry_(including_sour)___healthy,0.5334
+baseline,out_of_scope,87,Allium triquetrum,Corn_(maize)___healthy,0.6522
+baseline,out_of_scope,88,Veronica officinalis,Cherry_(including_sour)___Powdery_mildew,0.7243
+baseline,out_of_scope,89,Aristolochia baetica,"Pepper,_bell___Bacterial_spot",0.9437
+baseline,out_of_scope,90,Trifolium campestre,Corn_(maize)___healthy,0.4864
+baseline,out_of_scope,91,Cardamine hirsuta,Tomato___Early_blight,0.6039
+baseline,out_of_scope,92,Clematis occidentalis,Strawberry___Leaf_scorch,0.8140
+baseline,out_of_scope,93,Potentilla reptans,Strawberry___Leaf_scorch,0.9534
+baseline,out_of_scope,94,Ostrya virginiana,Peach___Bacterial_spot,0.6774
+baseline,out_of_scope,95,Tarchonanthus littoralis,Strawberry___Leaf_scorch,0.6795
+baseline,out_of_scope,96,Cirsium vulgare,Tomato___Early_blight,0.7112
+baseline,out_of_scope,97,Heliotropium indicum,Tomato___Septoria_leaf_spot,0.5623
+baseline,out_of_scope,98,Ipomoea cordatotriloba,Strawberry___Leaf_scorch,0.9144
+baseline,out_of_scope,99,Populus deltoides,"Pepper,_bell___Bacterial_spot",0.4075
+baseline,out_of_scope,100,Anemonoides ranunculoides,Tomato___Early_blight,0.3980
+baseline,out_of_scope,101,Alliaria petiolata,Tomato___Septoria_leaf_spot,0.9171
+baseline,out_of_scope,102,Anemone edwardsiana,Grape___Black_rot,0.8626
+baseline,out_of_scope,103,Ulmus americana,Cherry_(including_sour)___Powdery_mildew,0.4459
+baseline,out_of_scope,104,Menispermum canadense,Tomato___healthy,0.3772
+baseline,out_of_scope,105,Lithospermum canescens,Peach___Bacterial_spot,0.3469
+baseline,out_of_scope,106,Microstegium vimineum,Corn_(maize)___healthy,0.9885
+baseline,out_of_scope,107,Fraxinus nigra,Grape___Black_rot,0.4252
+baseline,out_of_scope,108,Carduus pycnocephalus,Grape___Black_rot,0.9858
+baseline,out_of_scope,109,Tanacetum vulgare,Strawberry___Leaf_scorch,0.9998
+baseline,out_of_scope,110,Salvia sclarea,Strawberry___Leaf_scorch,0.9958
+baseline,out_of_scope,111,Malva neglecta,Tomato___Late_blight,0.6588
+baseline,out_of_scope,112,Ilex aquifolium,Grape___Black_rot,0.4533
+baseline,out_of_scope,113,Stylidium productum,Strawberry___Leaf_scorch,0.8511
+baseline,out_of_scope,114,Viola blanda,Tomato___Early_blight,0.9928
+baseline,out_of_scope,115,Hydrocotyle heteromeria,Grape___Black_rot,0.9649
+baseline,out_of_scope,116,Gaultheria procumbens,Strawberry___Leaf_scorch,0.6604
+baseline,out_of_scope,117,Scleranthus perennis,Strawberry___Leaf_scorch,0.8827
+baseline,out_of_scope,118,Malva thuringiaca,Tomato___Late_blight,0.6048
+baseline,out_of_scope,119,Carex stipata,Corn_(maize)___healthy,0.9810
+baseline,out_of_scope,120,Bistorta vivipara,Strawberry___Leaf_scorch,0.9562
+baseline,out_of_scope,121,"Animal, Boston terrier, Bulldog, Carnivore",Tomato___Tomato_Yellow_Leaf_Curl_Virus,0.7178
+baseline,out_of_scope,122,"Alaskan malamute, Canadian eskimo dog, Czechoslovakian wolfdog, Dog",Tomato___Late_blight,0.9642
+baseline,out_of_scope,123,"Antique car, Auto part, Automotive exterior, Building",Tomato___Septoria_leaf_spot,0.9723
+baseline,out_of_scope,124,"Basic pump, Clothing, Fashion accessory, Footwear",Cherry_(including_sour)___healthy,0.4458
+baseline,out_of_scope,125,"Antique car, Automotive design, Car, Luxury vehicle",Tomato___Septoria_leaf_spot,0.8441
+baseline,out_of_scope,126,"Auto part, Land vehicle, Transport, Vehicle",Tomato___Bacterial_spot,0.4909
+baseline,out_of_scope,127,"Chihuahua, Dog, Dog breed, Pet",Apple___Apple_scab,0.6915
+baseline,out_of_scope,128,"Automotive exterior, Bumper, Car, Door",Tomato___Leaf_Mold,0.3764
+baseline,out_of_scope,129,"Animal, Beak, Brown, Chicken",Peach___Bacterial_spot,0.7555
+baseline,out_of_scope,130,"Blue, Building, Door, Facade",Raspberry___healthy,0.1948
+baseline,out_of_scope,131,"Birthday cake, Buttercream, Cake, Candy",Apple___Black_rot,0.6436
+baseline,out_of_scope,132,"Boat, Ship, Watercraft",Tomato___Tomato_mosaic_virus,0.4058
+baseline,out_of_scope,133,"Animal sports, Borzoi, Dog, Dog sports",Corn_(maize)___healthy,0.9943
+baseline,out_of_scope,134,"Auto part, Automotive design, Automotive exterior, Bumper",Tomato___Leaf_Mold,0.7411
+baseline,out_of_scope,135,"Red, Water tank",Orange___Haunglongbing_(Citrus_greening),0.4934
+baseline,out_of_scope,136,"Animal, Bridle, Halter, Horse",Apple___healthy,0.4762
+baseline,out_of_scope,137,"Antique car, Automotive exterior, Car, Luxury vehicle",Soybean___healthy,0.5315
+baseline,out_of_scope,138,"Blue, Clothing, Costume, Land vehicle",Apple___Black_rot,0.9895
+baseline,out_of_scope,139,"Bread, Breakfast, Cuisine, Dairy Product",Corn_(maize)___Northern_Leaf_Blight,0.9480
+baseline,out_of_scope,140,"Curly coated retriever, Dog, Dog breed, Miniature Poodle",Apple___Black_rot,0.9939
+baseline,out_of_scope,141,"Beak, Bird of prey, Buzzard, Eagle",Squash___Powdery_mildew,0.2791
+baseline,out_of_scope,142,"Auto part, Machine, Tire, Wheel",Tomato___Septoria_leaf_spot,0.9174
+baseline,out_of_scope,143,"Automotive design, Automotive exterior, Bumper, Car","Pepper,_bell___Bacterial_spot",0.5888
+baseline,out_of_scope,144,"Building, Floor, Garage door, Property",Apple___Cedar_apple_rust,0.8301
+baseline,out_of_scope,145,"Cookware and bakeware, Cuisine, Dish, Meat",Tomato___Late_blight,0.8925
+baseline,out_of_scope,146,"Cabinetry, Countertop, Drawer, Floor",Tomato___Bacterial_spot,0.8605
+baseline,out_of_scope,147,"Bread, Cake, Cuisine, Dish",Potato___Late_blight,0.9460
+baseline,out_of_scope,148,"Decor, Furniture, Globe, Illustration",Apple___Apple_scab,0.4106
+baseline,out_of_scope,149,"Art, Carving, Door handle, Door knocker",Grape___Esca_(Black_Measles),0.4543
+baseline,out_of_scope,150,"Auto part, Automotive exterior, Car, Compact car",Tomato___Leaf_Mold,0.4741
+baseline,out_of_scope,151,"Aerospace engineering, Aircraft, Machine, Satellite",Grape___Esca_(Black_Measles),0.5861
+baseline,out_of_scope,152,"Baked goods, Breakfast, Cuisine, Dairy Product","Pepper,_bell___Bacterial_spot",0.8443
+baseline,out_of_scope,153,"Green, Pin",Tomato___Septoria_leaf_spot,0.8923
+baseline,out_of_scope,154,"Car, Classic car, Compact car, Executive car",Tomato___Septoria_leaf_spot,0.8247
+baseline,out_of_scope,155,"Air force, Air show, Aircraft engine, Airline",Tomato___Septoria_leaf_spot,0.8832
+baseline,out_of_scope,156,"Boat, Dinghy, Dinghy sailing, Keelboat",Corn_(maize)___healthy,0.5757
+baseline,out_of_scope,157,"Building, Chimney, Landmark",Tomato___healthy,0.9627
+baseline,out_of_scope,158,"Australian cattle dog, Close-up, Dog, Dog breed",Apple___Black_rot,0.9517
+baseline,out_of_scope,159,"Filling station, Sign",Tomato___Leaf_Mold,0.5797
+baseline,out_of_scope,160,"Auto part, Automotive exterior, Bumper, Car","Pepper,_bell___Bacterial_spot",0.4152
+baseline,out_of_scope,161,"Baking, Bread, Cinnamon roll, Cuisine",Potato___Early_blight,0.8880
+baseline,out_of_scope,162,"Automotive design, Automotive exterior, Bumper, Car",Tomato___Septoria_leaf_spot,0.9184
+baseline,out_of_scope,163,"Beauty, Bottle, Green, Red",Peach___Bacterial_spot,0.8962
+baseline,out_of_scope,164,"Animal, Beak, Bird, Fauna",Apple___Black_rot,0.3309
+baseline,out_of_scope,165,"Antique car, Auto show, Car, Classic car",Tomato___Septoria_leaf_spot,0.8155
+baseline,out_of_scope,166,"Baboon, Monkey, Old world monkey",Tomato___Septoria_leaf_spot,0.4067
+baseline,out_of_scope,167,"Carnivore, Dog, Dog breed, Drentse patrijshond",Apple___Black_rot,0.9737
+baseline,out_of_scope,168,"Boat, Flagship, Frigate, Galleon",Tomato___Target_Spot,0.4105
+baseline,out_of_scope,169,"Aircraft engine, Airliner, Airplane, Aviation",Tomato___Bacterial_spot,0.4775
+baseline,out_of_scope,170,"1957 chevrolet, Antique car, Automotive exterior, Car",Tomato___Septoria_leaf_spot,0.7983
+baseline,out_of_scope,171,"Art, Conch (Musical Instrument), Conch (Shell), Shell",Blueberry___healthy,0.4983
+baseline,out_of_scope,172,"Antique car, Car, Classic car, Land vehicle",Tomato___Septoria_leaf_spot,0.7635
+baseline,out_of_scope,173,"Caffè macchiato, Café au lait, Coffee (drink), Coffee cup",Blueberry___healthy,0.8066
+baseline,out_of_scope,174,"Auto part, Automotive exterior, Jeep cj, Land vehicle",Soybean___healthy,0.3872
+baseline,out_of_scope,175,"Home appliance, Kettle, Metal, Teapot",Tomato___Late_blight,0.7491
+baseline,out_of_scope,176,"Beak, Bird, Fauna, Shorebird",Apple___Black_rot,0.9892
+baseline,out_of_scope,177,"Dhole, Fauna, Fox, Jackal",Apple___Black_rot,0.9279
+baseline,out_of_scope,178,"Hardwood, Table, Wood, Wood stain","Pepper,_bell___healthy",0.6846
+baseline,out_of_scope,179,"Electrical network, Electronics, Machine",Tomato___Septoria_leaf_spot,0.9933
+baseline,out_of_scope,180,"Baking, Bread, Brioche, Challah","Pepper,_bell___Bacterial_spot",0.3532
+baseline,out_of_scope,181,"Carnivore, Fauna, Lemur, Mammal",Tomato___Septoria_leaf_spot,0.8446
+baseline,out_of_scope,182,"Art, Clothing, Fashion accessory, Pattern",Corn_(maize)___Northern_Leaf_Blight,0.5231
+baseline,out_of_scope,183,"Electrical connector, Electronic device",Peach___Bacterial_spot,0.9955
+baseline,out_of_scope,184,"Antique car, Automotive design, Automotive exterior, Car",Grape___healthy,0.2650
+baseline,out_of_scope,185,"Board game, Chess, Chessboard, Game",Peach___healthy,0.3485
+baseline,out_of_scope,186,"Belt, Black, Dog, Dog breed",Apple___Black_rot,0.9599
+baseline,out_of_scope,187,"Domestic rabbit, Fauna, Hare, Pet",Cherry_(including_sour)___healthy,0.8424
+baseline,out_of_scope,188,"Banitsa, Cake, Cuisine, Dessert",Strawberry___Leaf_scorch,0.9024
+baseline,out_of_scope,189,"Animal, Beak, Bird, Fauna",Apple___Black_rot,0.3185
+baseline,out_of_scope,190,"Close-up, Iron (Material)",Apple___Black_rot,0.8173
+baseline,out_of_scope,191,"Auto part, Automotive exterior, Building, Bumper",Tomato___Bacterial_spot,0.5621
+baseline,out_of_scope,192,"Art, Bed, Cabin, Cabinetry",Apple___Black_rot,0.3117
+baseline,out_of_scope,193,"Cuisine, Dessert, Dish, Food","Pepper,_bell___Bacterial_spot",0.6697
+baseline,out_of_scope,194,"Big cats, Fauna, Snow leopard, Tiger",Tomato___Tomato_Yellow_Leaf_Curl_Virus,0.9644
+baseline,out_of_scope,195,"Affogato, Caffè macchiato, Café au lait, Cappuccino",Tomato___Late_blight,0.4300
+baseline,out_of_scope,196,"Art, Blouse, Clothing, Knitting",Tomato___Early_blight,0.9648
+baseline,out_of_scope,197,"Box turtle, Common snapping turtle, Fauna, Marine biology",Tomato___Late_blight,0.7823
+baseline,out_of_scope,198,"Alcoholic beverage, Champagne stemware, Cocktail, Drink",Strawberry___Leaf_scorch,0.3733
+baseline,out_of_scope,199,"Metal, Steel, Tin can",Tomato___Late_blight,0.8561
+baseline,out_of_scope,200,"Electronic device, Electronics, Multimedia, Sound box",Tomato___Leaf_Mold,0.6374
+version_a,field,1,Apple___Apple_scab,"Pepper,_bell___Bacterial_spot",0.3947
+version_a,field,2,Apple___Apple_scab,Strawberry___Leaf_scorch,0.9682
+version_a,field,3,Apple___Apple_scab,"Pepper,_bell___Bacterial_spot",0.7893
+version_a,field,4,Apple___Apple_scab,Potato___Early_blight,0.7002
+version_a,field,5,Apple___Apple_scab,Apple___Apple_scab,0.9979
+version_a,field,6,Apple___Apple_scab,"Pepper,_bell___Bacterial_spot",0.5129
+version_a,field,7,Apple___Cedar_apple_rust,Grape___Esca_(Black_Measles),0.9996
+version_a,field,8,Apple___Cedar_apple_rust,Apple___Black_rot,0.9953
+version_a,field,9,Apple___Cedar_apple_rust,Apple___Cedar_apple_rust,0.4542
+version_a,field,10,Apple___Cedar_apple_rust,Tomato___Septoria_leaf_spot,0.5167
+version_a,field,11,Apple___Cedar_apple_rust,Peach___Bacterial_spot,0.5972
+version_a,field,12,Apple___Cedar_apple_rust,Grape___Esca_(Black_Measles),0.8554
+version_a,field,13,Apple___healthy,Apple___healthy,0.9287
+version_a,field,14,Apple___healthy,Apple___healthy,0.5305
+version_a,field,15,Apple___healthy,"Pepper,_bell___healthy",0.9998
+version_a,field,16,Apple___healthy,"Pepper,_bell___Bacterial_spot",0.9688
+version_a,field,17,Apple___healthy,Blueberry___healthy,0.8730
+version_a,field,18,Apple___healthy,Cherry_(including_sour)___healthy,0.8429
+version_a,field,19,Blueberry___healthy,Tomato___Late_blight,0.9928
+version_a,field,20,Blueberry___healthy,Blueberry___healthy,0.9883
+version_a,field,21,Blueberry___healthy,Tomato___Late_blight,0.9455
+version_a,field,22,Blueberry___healthy,Apple___Apple_scab,0.4677
+version_a,field,23,Blueberry___healthy,Strawberry___Leaf_scorch,0.4099
+version_a,field,24,Blueberry___healthy,"Pepper,_bell___Bacterial_spot",0.9991
+version_a,field,25,Cherry_(including_sour)___healthy,Apple___healthy,0.9997
+version_a,field,26,Cherry_(including_sour)___healthy,"Pepper,_bell___Bacterial_spot",0.9951
+version_a,field,27,Cherry_(including_sour)___healthy,Corn_(maize)___Common_rust_,0.8277
+version_a,field,28,Cherry_(including_sour)___healthy,Raspberry___healthy,0.9479
+version_a,field,29,Cherry_(including_sour)___healthy,Apple___Apple_scab,0.7956
+version_a,field,30,Cherry_(including_sour)___healthy,Blueberry___healthy,0.8724
+version_a,field,31,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Northern_Leaf_Blight,0.4029
+version_a,field,32,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9966
+version_a,field,33,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___healthy,0.9996
+version_a,field,34,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9883
+version_a,field,35,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,"Pepper,_bell___Bacterial_spot",0.8630
+version_a,field,36,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Northern_Leaf_Blight,0.6952
+version_a,field,37,Corn_(maize)___Common_rust_,Corn_(maize)___Northern_Leaf_Blight,0.8281
+version_a,field,38,Corn_(maize)___Common_rust_,Corn_(maize)___Common_rust_,0.6444
+version_a,field,39,Corn_(maize)___Common_rust_,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.8061
+version_a,field,40,Corn_(maize)___Common_rust_,Corn_(maize)___Common_rust_,0.9954
+version_a,field,41,Corn_(maize)___Common_rust_,Corn_(maize)___Northern_Leaf_Blight,0.9953
+version_a,field,42,Corn_(maize)___Common_rust_,Corn_(maize)___Common_rust_,0.5176
+version_a,field,43,Corn_(maize)___Northern_Leaf_Blight,Corn_(maize)___Northern_Leaf_Blight,1.0000
+version_a,field,44,Corn_(maize)___Northern_Leaf_Blight,Corn_(maize)___healthy,0.9401
+version_a,field,45,Corn_(maize)___Northern_Leaf_Blight,Corn_(maize)___healthy,0.8888
+version_a,field,46,Corn_(maize)___Northern_Leaf_Blight,Corn_(maize)___Northern_Leaf_Blight,1.0000
+version_a,field,47,Corn_(maize)___Northern_Leaf_Blight,Corn_(maize)___Northern_Leaf_Blight,0.5009
+version_a,field,48,Corn_(maize)___Northern_Leaf_Blight,Corn_(maize)___healthy,0.9511
+version_a,field,49,Grape___Black_rot,Tomato___Septoria_leaf_spot,0.5544
+version_a,field,50,Grape___Black_rot,Grape___Esca_(Black_Measles),1.0000
+version_a,field,51,Grape___Black_rot,Grape___Black_rot,0.9681
+version_a,field,52,Grape___Black_rot,"Pepper,_bell___Bacterial_spot",0.6716
+version_a,field,53,Grape___Black_rot,Grape___Esca_(Black_Measles),0.9914
+version_a,field,54,Grape___Black_rot,Grape___Black_rot,0.9990
+version_a,field,55,Grape___healthy,Grape___healthy,0.6488
+version_a,field,56,Grape___healthy,Apple___Apple_scab,0.5097
+version_a,field,57,Grape___healthy,Grape___healthy,0.5511
+version_a,field,58,Grape___healthy,Corn_(maize)___Common_rust_,0.5873
+version_a,field,59,Grape___healthy,Tomato___Late_blight,0.6338
+version_a,field,60,Grape___healthy,Grape___Black_rot,0.9761
+version_a,field,61,Peach___healthy,Tomato___Late_blight,0.7697
+version_a,field,62,Peach___healthy,Corn_(maize)___healthy,0.9964
+version_a,field,63,Peach___healthy,Tomato___Early_blight,0.7447
+version_a,field,64,Peach___healthy,Corn_(maize)___healthy,0.9937
+version_a,field,65,Peach___healthy,"Pepper,_bell___Bacterial_spot",0.9985
+version_a,field,66,Peach___healthy,Corn_(maize)___healthy,0.4754
+version_a,field,67,"Pepper,_bell___Bacterial_spot",Potato___Early_blight,0.9880
+version_a,field,68,"Pepper,_bell___Bacterial_spot","Pepper,_bell___Bacterial_spot",0.9992
+version_a,field,69,"Pepper,_bell___Bacterial_spot","Pepper,_bell___Bacterial_spot",1.0000
+version_a,field,70,"Pepper,_bell___Bacterial_spot","Pepper,_bell___Bacterial_spot",0.9940
+version_a,field,71,"Pepper,_bell___Bacterial_spot","Pepper,_bell___Bacterial_spot",0.6921
+version_a,field,72,"Pepper,_bell___Bacterial_spot","Pepper,_bell___Bacterial_spot",1.0000
+version_a,field,73,"Pepper,_bell___healthy","Pepper,_bell___healthy",0.9132
+version_a,field,74,"Pepper,_bell___healthy","Pepper,_bell___Bacterial_spot",0.9178
+version_a,field,75,"Pepper,_bell___healthy","Pepper,_bell___healthy",0.5030
+version_a,field,76,"Pepper,_bell___healthy",Cherry_(including_sour)___Powdery_mildew,0.9564
+version_a,field,77,"Pepper,_bell___healthy","Pepper,_bell___Bacterial_spot",0.8216
+version_a,field,78,"Pepper,_bell___healthy",Tomato___Early_blight,0.9668
+version_a,field,79,Potato___Early_blight,Potato___Early_blight,0.9990
+version_a,field,80,Potato___Early_blight,Potato___Early_blight,0.9986
+version_a,field,81,Potato___Early_blight,Tomato___Late_blight,0.9999
+version_a,field,82,Potato___Early_blight,"Pepper,_bell___Bacterial_spot",0.9676
+version_a,field,83,Potato___Early_blight,Peach___Bacterial_spot,0.9567
+version_a,field,84,Potato___Early_blight,Tomato___Septoria_leaf_spot,1.0000
+version_a,field,85,Potato___Late_blight,Potato___Late_blight,0.9475
+version_a,field,86,Potato___Late_blight,Tomato___Septoria_leaf_spot,0.5552
+version_a,field,87,Potato___Late_blight,Potato___Late_blight,0.9998
+version_a,field,88,Potato___Late_blight,Tomato___Late_blight,0.4217
+version_a,field,89,Potato___Late_blight,Potato___Late_blight,1.0000
+version_a,field,90,Potato___Late_blight,"Pepper,_bell___Bacterial_spot",0.4173
+version_a,field,91,Raspberry___healthy,Strawberry___Leaf_scorch,0.5294
+version_a,field,92,Raspberry___healthy,Raspberry___healthy,0.9866
+version_a,field,93,Raspberry___healthy,Raspberry___healthy,0.9978
+version_a,field,94,Raspberry___healthy,Strawberry___Leaf_scorch,0.9497
+version_a,field,95,Raspberry___healthy,Soybean___healthy,0.6448
+version_a,field,96,Raspberry___healthy,Raspberry___healthy,0.6176
+version_a,field,97,Soybean___healthy,Potato___Early_blight,0.9651
+version_a,field,98,Soybean___healthy,Potato___Early_blight,0.9905
+version_a,field,99,Soybean___healthy,Potato___Early_blight,0.4309
+version_a,field,100,Soybean___healthy,"Pepper,_bell___Bacterial_spot",0.7969
+version_a,field,101,Soybean___healthy,Corn_(maize)___healthy,0.8086
+version_a,field,102,Soybean___healthy,Tomato___Late_blight,0.9750
+version_a,field,103,Squash___Powdery_mildew,Squash___Powdery_mildew,0.6172
+version_a,field,104,Squash___Powdery_mildew,Squash___Powdery_mildew,0.8149
+version_a,field,105,Squash___Powdery_mildew,Grape___Black_rot,0.8987
+version_a,field,106,Squash___Powdery_mildew,Squash___Powdery_mildew,0.8443
+version_a,field,107,Squash___Powdery_mildew,Corn_(maize)___healthy,0.9201
+version_a,field,108,Squash___Powdery_mildew,Squash___Powdery_mildew,0.5837
+version_a,field,109,Strawberry___healthy,Strawberry___Leaf_scorch,0.9548
+version_a,field,110,Strawberry___healthy,Corn_(maize)___healthy,0.5718
+version_a,field,111,Strawberry___healthy,Grape___Black_rot,0.7509
+version_a,field,112,Strawberry___healthy,"Pepper,_bell___Bacterial_spot",0.5155
+version_a,field,113,Strawberry___healthy,Raspberry___healthy,0.7613
+version_a,field,114,Strawberry___healthy,Strawberry___healthy,0.9974
+version_a,field,115,Tomato___Bacterial_spot,Tomato___Early_blight,0.9871
+version_a,field,116,Tomato___Bacterial_spot,Grape___Black_rot,0.8789
+version_a,field,117,Tomato___Bacterial_spot,Grape___Black_rot,0.9994
+version_a,field,118,Tomato___Bacterial_spot,Potato___Early_blight,0.5872
+version_a,field,119,Tomato___Bacterial_spot,Tomato___Late_blight,0.9928
+version_a,field,120,Tomato___Bacterial_spot,"Pepper,_bell___Bacterial_spot",0.9208
+version_a,field,121,Tomato___Early_blight,Tomato___Late_blight,0.2896
+version_a,field,122,Tomato___Early_blight,"Pepper,_bell___Bacterial_spot",0.6141
+version_a,field,123,Tomato___Early_blight,"Pepper,_bell___Bacterial_spot",0.8491
+version_a,field,124,Tomato___Early_blight,"Pepper,_bell___Bacterial_spot",0.9170
+version_a,field,125,Tomato___Early_blight,Tomato___Early_blight,0.9999
+version_a,field,126,Tomato___Early_blight,Squash___Powdery_mildew,0.9382
+version_a,field,127,Tomato___Late_blight,Tomato___Early_blight,0.9526
+version_a,field,128,Tomato___Late_blight,Tomato___Septoria_leaf_spot,0.9452
+version_a,field,129,Tomato___Late_blight,Tomato___Late_blight,0.9960
+version_a,field,130,Tomato___Late_blight,Potato___Late_blight,0.8193
+version_a,field,131,Tomato___Late_blight,Tomato___Late_blight,0.7301
+version_a,field,132,Tomato___Late_blight,Tomato___Late_blight,0.9789
+version_a,field,133,Tomato___Leaf_Mold,Tomato___Late_blight,0.9973
+version_a,field,134,Tomato___Leaf_Mold,"Pepper,_bell___Bacterial_spot",0.6797
+version_a,field,135,Tomato___Leaf_Mold,"Pepper,_bell___Bacterial_spot",0.8632
+version_a,field,136,Tomato___Leaf_Mold,Tomato___Late_blight,0.8564
+version_a,field,137,Tomato___Leaf_Mold,Tomato___Late_blight,0.9966
+version_a,field,138,Tomato___Leaf_Mold,Tomato___Early_blight,0.9152
+version_a,field,139,Tomato___Septoria_leaf_spot,"Pepper,_bell___Bacterial_spot",0.9957
+version_a,field,140,Tomato___Septoria_leaf_spot,Potato___Early_blight,0.8392
+version_a,field,141,Tomato___Septoria_leaf_spot,Tomato___Septoria_leaf_spot,0.9170
+version_a,field,142,Tomato___Septoria_leaf_spot,Tomato___Septoria_leaf_spot,0.9796
+version_a,field,143,Tomato___Septoria_leaf_spot,Potato___Early_blight,0.9980
+version_a,field,144,Tomato___Septoria_leaf_spot,"Pepper,_bell___Bacterial_spot",0.5995
+version_a,field,145,Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato___Septoria_leaf_spot,0.4933
+version_a,field,146,Tomato___Tomato_Yellow_Leaf_Curl_Virus,Raspberry___healthy,0.6227
+version_a,field,147,Tomato___Tomato_Yellow_Leaf_Curl_Virus,Corn_(maize)___healthy,0.9821
+version_a,field,148,Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato___Tomato_Yellow_Leaf_Curl_Virus,0.5774
+version_a,field,149,Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato___Leaf_Mold,0.5617
+version_a,field,150,Tomato___Tomato_Yellow_Leaf_Curl_Virus,Squash___Powdery_mildew,0.6003
+version_a,field,151,Tomato___Tomato_mosaic_virus,Tomato___healthy,0.8261
+version_a,field,152,Tomato___Tomato_mosaic_virus,Grape___Esca_(Black_Measles),0.6277
+version_a,field,153,Tomato___Tomato_mosaic_virus,Tomato___Septoria_leaf_spot,0.4725
+version_a,field,154,Tomato___Tomato_mosaic_virus,Tomato___Leaf_Mold,0.6855
+version_a,field,155,Tomato___Tomato_mosaic_virus,Grape___Black_rot,0.8983
+version_a,field,156,Tomato___Tomato_mosaic_virus,Apple___Apple_scab,0.4931
+version_a,field,157,Tomato___healthy,Tomato___Late_blight,0.7994
+version_a,field,158,Tomato___healthy,Tomato___Late_blight,0.8393
+version_a,field,159,Tomato___healthy,Blueberry___healthy,0.6304
+version_a,field,160,Tomato___healthy,"Pepper,_bell___Bacterial_spot",0.6740
+version_a,field,161,Tomato___healthy,Tomato___Septoria_leaf_spot,0.5331
+version_a,field,162,Tomato___healthy,Tomato___Late_blight,0.3614
+version_a,out_of_scope,1,Salix bebbiana,"Pepper,_bell___Bacterial_spot",0.9258
+version_a,out_of_scope,2,Mazus miquelii,Tomato___Early_blight,0.5612
+version_a,out_of_scope,3,Apium prostratum,"Pepper,_bell___Bacterial_spot",1.0000
+version_a,out_of_scope,4,Acer platanoides,Tomato___Septoria_leaf_spot,0.6394
+version_a,out_of_scope,5,Ficaria verna,Tomato___Late_blight,0.4791
+version_a,out_of_scope,6,Lindera benzoin,Apple___Black_rot,0.7037
+version_a,out_of_scope,7,Viburnum sieboldii,Tomato___Septoria_leaf_spot,0.5791
+version_a,out_of_scope,8,Geranium robertianum,Grape___Esca_(Black_Measles),0.9568
+version_a,out_of_scope,9,Betonica officinalis,Grape___Black_rot,0.6017
+version_a,out_of_scope,10,Causonis japonica,Soybean___healthy,0.9276
+version_a,out_of_scope,11,Viola arvensis,Tomato___Late_blight,0.7082
+version_a,out_of_scope,12,Elaeagnus umbellata,Tomato___Septoria_leaf_spot,0.8685
+version_a,out_of_scope,13,Eurybia radulina,Strawberry___Leaf_scorch,0.6123
+version_a,out_of_scope,14,Frangula alnus,Tomato___Early_blight,0.6804
+version_a,out_of_scope,15,Trifolium repens,Strawberry___Leaf_scorch,0.8074
+version_a,out_of_scope,16,Rhododendron periclymenoides,Apple___Black_rot,0.6143
+version_a,out_of_scope,17,Asarum arifolium,Tomato___Late_blight,0.8674
+version_a,out_of_scope,18,Lamium album,Tomato___healthy,0.5883
+version_a,out_of_scope,19,Ilex opaca,Apple___Black_rot,0.7331
+version_a,out_of_scope,20,Pistacia lentiscus,Tomato___Septoria_leaf_spot,0.3124
+version_a,out_of_scope,21,Arum italicum,Tomato___Early_blight,0.6130
+version_a,out_of_scope,22,Rumex obtusifolius,Tomato___Early_blight,0.9905
+version_a,out_of_scope,23,Arisaema triphyllum,Corn_(maize)___healthy,0.9903
+version_a,out_of_scope,24,Quercus mongolica,Tomato___Early_blight,0.9933
+version_a,out_of_scope,25,Euphorbia commutata,"Pepper,_bell___Bacterial_spot",0.9547
+version_a,out_of_scope,26,Ailanthus altissima,Apple___Black_rot,0.9110
+version_a,out_of_scope,27,Mitchella repens,Tomato___Late_blight,0.9999
+version_a,out_of_scope,28,Coleus barbatus,Strawberry___Leaf_scorch,0.8960
+version_a,out_of_scope,29,Apocynum cannabinum,Cherry_(including_sour)___healthy,0.5411
+version_a,out_of_scope,30,Rhus virens,"Pepper,_bell___Bacterial_spot",0.5156
+version_a,out_of_scope,31,Plantago coronopus,Tomato___Early_blight,0.7902
+version_a,out_of_scope,32,Maianthemum canadense,Cherry_(including_sour)___healthy,0.4908
+version_a,out_of_scope,33,Pennantia corymbosa,Cherry_(including_sour)___Powdery_mildew,0.8584
+version_a,out_of_scope,34,Capsella bursa-pastoris,Tomato___Septoria_leaf_spot,0.6414
+version_a,out_of_scope,35,Corylus avellana,Strawberry___Leaf_scorch,0.5588
+version_a,out_of_scope,36,Mallotus japonicus,Cherry_(including_sour)___Powdery_mildew,0.9617
+version_a,out_of_scope,37,Argentina anserina,Corn_(maize)___healthy,0.4185
+version_a,out_of_scope,38,Medeola virginiana,Tomato___Septoria_leaf_spot,0.3075
+version_a,out_of_scope,39,Paris quadrifolia,Corn_(maize)___healthy,0.3868
+version_a,out_of_scope,40,Croton fruticulosus,"Pepper,_bell___Bacterial_spot",0.9244
+version_a,out_of_scope,41,Veronica persica,Tomato___Septoria_leaf_spot,0.8877
+version_a,out_of_scope,42,Hydrocotyle tripartita,Potato___Early_blight,0.7392
+version_a,out_of_scope,43,Searsia lucida,Cherry_(including_sour)___healthy,0.9484
+version_a,out_of_scope,44,Apocynum venetum,Strawberry___Leaf_scorch,0.8393
+version_a,out_of_scope,45,Toxicodendron rydbergii,Peach___Bacterial_spot,0.9221
+version_a,out_of_scope,46,Koelreuteria paniculata,Cherry_(including_sour)___Powdery_mildew,0.3485
+version_a,out_of_scope,47,Toxicodendron radicans,Peach___Bacterial_spot,0.3646
+version_a,out_of_scope,48,Prunella vulgaris,Strawberry___Leaf_scorch,0.8199
+version_a,out_of_scope,49,Maytenus procumbens,Blueberry___healthy,0.3272
+version_a,out_of_scope,50,Platanus occidentalis,"Pepper,_bell___Bacterial_spot",0.9788
+version_a,out_of_scope,51,Acalypha indica,Tomato___Septoria_leaf_spot,0.9903
+version_a,out_of_scope,52,Juglans nigra,Tomato___Late_blight,0.5202
+version_a,out_of_scope,53,Geranium lucidum,Grape___Black_rot,0.8773
+version_a,out_of_scope,54,Myrica gale,Peach___Bacterial_spot,0.7700
+version_a,out_of_scope,55,Brunnera macrophylla,Strawberry___Leaf_scorch,0.5969
+version_a,out_of_scope,56,Acer negundo,Apple___Apple_scab,0.4397
+version_a,out_of_scope,57,Toxicodendron diversilobum,Tomato___healthy,0.9919
+version_a,out_of_scope,58,Urtica urens,Grape___Black_rot,0.9893
+version_a,out_of_scope,59,Cynanchum laeve,Squash___Powdery_mildew,0.3764
+version_a,out_of_scope,60,Lamium galeobdolon,Grape___Black_rot,0.9746
+version_a,out_of_scope,61,Ribes cereum,Grape___healthy,0.5017
+version_a,out_of_scope,62,Ribes glandulosum,Tomato___Septoria_leaf_spot,0.9881
+version_a,out_of_scope,63,Oxalis purpurea,Apple___Black_rot,0.9993
+version_a,out_of_scope,64,Claytonia perfoliata,Corn_(maize)___healthy,0.9489
+version_a,out_of_scope,65,Chimaphila maculata,Grape___Esca_(Black_Measles),0.9956
+version_a,out_of_scope,66,Potentilla recta,Strawberry___Leaf_scorch,0.9795
+version_a,out_of_scope,67,Arctostaphylos crustacea,Tomato___Septoria_leaf_spot,0.7347
+version_a,out_of_scope,68,Nandina domestica,Strawberry___Leaf_scorch,0.7096
+version_a,out_of_scope,69,Plantago major,Tomato___Septoria_leaf_spot,0.4890
+version_a,out_of_scope,70,Perilla frutescens,Tomato___Early_blight,0.8063
+version_a,out_of_scope,71,Geum macrophyllum,Corn_(maize)___healthy,0.9855
+version_a,out_of_scope,72,Pseudopanax arboreus,Tomato___Early_blight,0.6809
+version_a,out_of_scope,73,Salix planifolia,"Pepper,_bell___Bacterial_spot",0.9834
+version_a,out_of_scope,74,Berberis thunbergii,Strawberry___Leaf_scorch,0.5645
+version_a,out_of_scope,75,Aquilegia canadensis,Grape___Esca_(Black_Measles),0.7485
+version_a,out_of_scope,76,Pueraria montana,Tomato___Early_blight,0.8283
+version_a,out_of_scope,77,Lilium auratum,Grape___Esca_(Black_Measles),0.9595
+version_a,out_of_scope,78,Euphorbia lathyris,Tomato___Early_blight,0.9638
+version_a,out_of_scope,79,Acer pseudoplatanus,Grape___Black_rot,0.9947
+version_a,out_of_scope,80,Oxalis acetosella,Apple___Black_rot,0.9775
+version_a,out_of_scope,81,Fagus grandifolia,Cherry_(including_sour)___Powdery_mildew,0.7535
+version_a,out_of_scope,82,Lycopus europaeus,"Pepper,_bell___Bacterial_spot",0.9986
+version_a,out_of_scope,83,Scutellaria lateriflora,Tomato___Late_blight,0.7771
+version_a,out_of_scope,84,Chamaenerion angustifolium,Cherry_(including_sour)___Powdery_mildew,0.7328
+version_a,out_of_scope,85,Erechtites hieraciifolius,Corn_(maize)___healthy,0.9822
+version_a,out_of_scope,86,Clintonia uniflora,Cherry_(including_sour)___healthy,0.7338
+version_a,out_of_scope,87,Allium triquetrum,Tomato___Early_blight,0.9426
+version_a,out_of_scope,88,Veronica officinalis,Cherry_(including_sour)___Powdery_mildew,0.8970
+version_a,out_of_scope,89,Aristolochia baetica,"Pepper,_bell___Bacterial_spot",0.8416
+version_a,out_of_scope,90,Trifolium campestre,Tomato___Early_blight,0.4044
+version_a,out_of_scope,91,Cardamine hirsuta,Strawberry___Leaf_scorch,0.7011
+version_a,out_of_scope,92,Clematis occidentalis,Cherry_(including_sour)___Powdery_mildew,0.4164
+version_a,out_of_scope,93,Potentilla reptans,Strawberry___Leaf_scorch,0.9915
+version_a,out_of_scope,94,Ostrya virginiana,Peach___Bacterial_spot,0.9085
+version_a,out_of_scope,95,Tarchonanthus littoralis,Strawberry___Leaf_scorch,0.9023
+version_a,out_of_scope,96,Cirsium vulgare,Grape___Esca_(Black_Measles),0.5034
+version_a,out_of_scope,97,Heliotropium indicum,Tomato___Septoria_leaf_spot,0.7943
+version_a,out_of_scope,98,Ipomoea cordatotriloba,Strawberry___Leaf_scorch,0.4495
+version_a,out_of_scope,99,Populus deltoides,"Pepper,_bell___Bacterial_spot",0.6433
+version_a,out_of_scope,100,Anemonoides ranunculoides,Strawberry___Leaf_scorch,0.3676
+version_a,out_of_scope,101,Alliaria petiolata,Tomato___Septoria_leaf_spot,0.9873
+version_a,out_of_scope,102,Anemone edwardsiana,"Pepper,_bell___Bacterial_spot",0.7542
+version_a,out_of_scope,103,Ulmus americana,"Pepper,_bell___Bacterial_spot",0.3285
+version_a,out_of_scope,104,Menispermum canadense,"Pepper,_bell___Bacterial_spot",0.9949
+version_a,out_of_scope,105,Lithospermum canescens,Strawberry___Leaf_scorch,0.6835
+version_a,out_of_scope,106,Microstegium vimineum,Corn_(maize)___healthy,0.9984
+version_a,out_of_scope,107,Fraxinus nigra,Corn_(maize)___healthy,0.9874
+version_a,out_of_scope,108,Carduus pycnocephalus,Grape___Black_rot,0.9931
+version_a,out_of_scope,109,Tanacetum vulgare,Strawberry___Leaf_scorch,0.9964
+version_a,out_of_scope,110,Salvia sclarea,Strawberry___Leaf_scorch,0.9982
+version_a,out_of_scope,111,Malva neglecta,Tomato___Late_blight,0.9949
+version_a,out_of_scope,112,Ilex aquifolium,Grape___Esca_(Black_Measles),0.9435
+version_a,out_of_scope,113,Stylidium productum,Strawberry___Leaf_scorch,0.9596
+version_a,out_of_scope,114,Viola blanda,Tomato___Early_blight,0.9945
+version_a,out_of_scope,115,Hydrocotyle heteromeria,Grape___Black_rot,0.6420
+version_a,out_of_scope,116,Gaultheria procumbens,Tomato___Septoria_leaf_spot,0.9866
+version_a,out_of_scope,117,Scleranthus perennis,Strawberry___Leaf_scorch,0.9321
+version_a,out_of_scope,118,Malva thuringiaca,Tomato___Late_blight,0.4887
+version_a,out_of_scope,119,Carex stipata,Corn_(maize)___healthy,0.9911
+version_a,out_of_scope,120,Bistorta vivipara,Strawberry___Leaf_scorch,0.7715
+version_a,out_of_scope,121,"Animal, Boston terrier, Bulldog, Carnivore","Pepper,_bell___healthy",0.2645
+version_a,out_of_scope,122,"Alaskan malamute, Canadian eskimo dog, Czechoslovakian wolfdog, Dog",Apple___Black_rot,0.9856
+version_a,out_of_scope,123,"Antique car, Auto part, Automotive exterior, Building",Tomato___Septoria_leaf_spot,0.9060
+version_a,out_of_scope,124,"Basic pump, Clothing, Fashion accessory, Footwear","Pepper,_bell___healthy",0.7575
+version_a,out_of_scope,125,"Antique car, Automotive design, Car, Luxury vehicle",Tomato___Septoria_leaf_spot,0.4353
+version_a,out_of_scope,126,"Auto part, Land vehicle, Transport, Vehicle","Pepper,_bell___Bacterial_spot",0.7396
+version_a,out_of_scope,127,"Chihuahua, Dog, Dog breed, Pet",Apple___Apple_scab,0.9347
+version_a,out_of_scope,128,"Automotive exterior, Bumper, Car, Door",Tomato___Leaf_Mold,0.6021
+version_a,out_of_scope,129,"Animal, Beak, Brown, Chicken",Peach___Bacterial_spot,0.9473
+version_a,out_of_scope,130,"Blue, Building, Door, Facade","Pepper,_bell___healthy",0.2945
+version_a,out_of_scope,131,"Birthday cake, Buttercream, Cake, Candy",Grape___Black_rot,0.3943
+version_a,out_of_scope,132,"Boat, Ship, Watercraft",Corn_(maize)___healthy,0.9384
+version_a,out_of_scope,133,"Animal sports, Borzoi, Dog, Dog sports",Corn_(maize)___healthy,0.9935
+version_a,out_of_scope,134,"Auto part, Automotive design, Automotive exterior, Bumper",Tomato___Leaf_Mold,0.6287
+version_a,out_of_scope,135,"Red, Water tank","Pepper,_bell___healthy",0.7038
+version_a,out_of_scope,136,"Animal, Bridle, Halter, Horse",Apple___healthy,0.4982
+version_a,out_of_scope,137,"Antique car, Automotive exterior, Car, Luxury vehicle",Soybean___healthy,0.6847
+version_a,out_of_scope,138,"Blue, Clothing, Costume, Land vehicle",Apple___Black_rot,0.7589
+version_a,out_of_scope,139,"Bread, Breakfast, Cuisine, Dairy Product",Corn_(maize)___Northern_Leaf_Blight,0.5751
+version_a,out_of_scope,140,"Curly coated retriever, Dog, Dog breed, Miniature Poodle",Apple___Black_rot,0.9858
+version_a,out_of_scope,141,"Beak, Bird of prey, Buzzard, Eagle",Cherry_(including_sour)___healthy,0.3937
+version_a,out_of_scope,142,"Auto part, Machine, Tire, Wheel",Tomato___Septoria_leaf_spot,0.8389
+version_a,out_of_scope,143,"Automotive design, Automotive exterior, Bumper, Car",Peach___healthy,0.2975
+version_a,out_of_scope,144,"Building, Floor, Garage door, Property",Cherry_(including_sour)___Powdery_mildew,0.6431
+version_a,out_of_scope,145,"Cookware and bakeware, Cuisine, Dish, Meat",Apple___Black_rot,0.8984
+version_a,out_of_scope,146,"Cabinetry, Countertop, Drawer, Floor",Tomato___Bacterial_spot,0.4116
+version_a,out_of_scope,147,"Bread, Cake, Cuisine, Dish",Strawberry___Leaf_scorch,0.6467
+version_a,out_of_scope,148,"Decor, Furniture, Globe, Illustration",Grape___Esca_(Black_Measles),0.9741
+version_a,out_of_scope,149,"Art, Carving, Door handle, Door knocker",Grape___Esca_(Black_Measles),0.9278
+version_a,out_of_scope,150,"Auto part, Automotive exterior, Car, Compact car",Tomato___Leaf_Mold,0.6425
+version_a,out_of_scope,151,"Aerospace engineering, Aircraft, Machine, Satellite",Apple___Black_rot,0.5043
+version_a,out_of_scope,152,"Baked goods, Breakfast, Cuisine, Dairy Product","Pepper,_bell___Bacterial_spot",0.9831
+version_a,out_of_scope,153,"Green, Pin",Apple___Apple_scab,0.2972
+version_a,out_of_scope,154,"Car, Classic car, Compact car, Executive car",Tomato___Septoria_leaf_spot,0.7053
+version_a,out_of_scope,155,"Air force, Air show, Aircraft engine, Airline",Tomato___Septoria_leaf_spot,0.9843
+version_a,out_of_scope,156,"Boat, Dinghy, Dinghy sailing, Keelboat",Tomato___Septoria_leaf_spot,0.5491
+version_a,out_of_scope,157,"Building, Chimney, Landmark",Tomato___healthy,0.9655
+version_a,out_of_scope,158,"Australian cattle dog, Close-up, Dog, Dog breed",Apple___Black_rot,0.7227
+version_a,out_of_scope,159,"Filling station, Sign","Pepper,_bell___Bacterial_spot",0.5732
+version_a,out_of_scope,160,"Auto part, Automotive exterior, Bumper, Car","Pepper,_bell___Bacterial_spot",0.7112
+version_a,out_of_scope,161,"Baking, Bread, Cinnamon roll, Cuisine",Strawberry___Leaf_scorch,0.3433
+version_a,out_of_scope,162,"Automotive design, Automotive exterior, Bumper, Car",Tomato___Septoria_leaf_spot,0.6225
+version_a,out_of_scope,163,"Beauty, Bottle, Green, Red",Peach___Bacterial_spot,0.8372
+version_a,out_of_scope,164,"Animal, Beak, Bird, Fauna",Grape___Esca_(Black_Measles),0.8256
+version_a,out_of_scope,165,"Antique car, Auto show, Car, Classic car",Tomato___Septoria_leaf_spot,0.6348
+version_a,out_of_scope,166,"Baboon, Monkey, Old world monkey",Tomato___Septoria_leaf_spot,0.7623
+version_a,out_of_scope,167,"Carnivore, Dog, Dog breed, Drentse patrijshond",Apple___Black_rot,0.9720
+version_a,out_of_scope,168,"Boat, Flagship, Frigate, Galleon",Tomato___Target_Spot,0.4932
+version_a,out_of_scope,169,"Aircraft engine, Airliner, Airplane, Aviation",Tomato___Bacterial_spot,0.4885
+version_a,out_of_scope,170,"1957 chevrolet, Antique car, Automotive exterior, Car",Tomato___Septoria_leaf_spot,0.6839
+version_a,out_of_scope,171,"Art, Conch (Musical Instrument), Conch (Shell), Shell",Corn_(maize)___Common_rust_,0.8846
+version_a,out_of_scope,172,"Antique car, Car, Classic car, Land vehicle",Tomato___Septoria_leaf_spot,0.7781
+version_a,out_of_scope,173,"Caffè macchiato, Café au lait, Coffee (drink), Coffee cup",Corn_(maize)___healthy,0.6656
+version_a,out_of_scope,174,"Auto part, Automotive exterior, Jeep cj, Land vehicle",Soybean___healthy,0.2937
+version_a,out_of_scope,175,"Home appliance, Kettle, Metal, Teapot",Tomato___Late_blight,0.4737
+version_a,out_of_scope,176,"Beak, Bird, Fauna, Shorebird",Apple___Black_rot,0.9979
+version_a,out_of_scope,177,"Dhole, Fauna, Fox, Jackal",Apple___Black_rot,0.9692
+version_a,out_of_scope,178,"Hardwood, Table, Wood, Wood stain","Pepper,_bell___healthy",0.6597
+version_a,out_of_scope,179,"Electrical network, Electronics, Machine",Tomato___Septoria_leaf_spot,0.9958
+version_a,out_of_scope,180,"Baking, Bread, Brioche, Challah",Strawberry___Leaf_scorch,0.4485
+version_a,out_of_scope,181,"Carnivore, Fauna, Lemur, Mammal",Tomato___Septoria_leaf_spot,0.8204
+version_a,out_of_scope,182,"Art, Clothing, Fashion accessory, Pattern",Corn_(maize)___Northern_Leaf_Blight,0.4552
+version_a,out_of_scope,183,"Electrical connector, Electronic device",Peach___Bacterial_spot,1.0000
+version_a,out_of_scope,184,"Antique car, Automotive design, Automotive exterior, Car",Tomato___Septoria_leaf_spot,0.4132
+version_a,out_of_scope,185,"Board game, Chess, Chessboard, Game",Cherry_(including_sour)___healthy,0.4462
+version_a,out_of_scope,186,"Belt, Black, Dog, Dog breed",Apple___Black_rot,0.9963
+version_a,out_of_scope,187,"Domestic rabbit, Fauna, Hare, Pet",Grape___Black_rot,0.4559
+version_a,out_of_scope,188,"Banitsa, Cake, Cuisine, Dessert",Strawberry___Leaf_scorch,0.9958
+version_a,out_of_scope,189,"Animal, Beak, Bird, Fauna",Apple___Black_rot,0.9650
+version_a,out_of_scope,190,"Close-up, Iron (Material)",Apple___Black_rot,0.9939
+version_a,out_of_scope,191,"Auto part, Automotive exterior, Building, Bumper",Tomato___Bacterial_spot,0.8258
+version_a,out_of_scope,192,"Art, Bed, Cabin, Cabinetry",Apple___Black_rot,0.2344
+version_a,out_of_scope,193,"Cuisine, Dessert, Dish, Food","Pepper,_bell___Bacterial_spot",0.8177
+version_a,out_of_scope,194,"Big cats, Fauna, Snow leopard, Tiger",Tomato___Tomato_Yellow_Leaf_Curl_Virus,0.3989
+version_a,out_of_scope,195,"Affogato, Caffè macchiato, Café au lait, Cappuccino","Pepper,_bell___Bacterial_spot",0.7263
+version_a,out_of_scope,196,"Art, Blouse, Clothing, Knitting",Grape___Esca_(Black_Measles),0.9817
+version_a,out_of_scope,197,"Box turtle, Common snapping turtle, Fauna, Marine biology",Tomato___Late_blight,0.9411
+version_a,out_of_scope,198,"Alcoholic beverage, Champagne stemware, Cocktail, Drink",Strawberry___Leaf_scorch,0.6289
+version_a,out_of_scope,199,"Metal, Steel, Tin can",Tomato___Late_blight,0.7129
+version_a,out_of_scope,200,"Electronic device, Electronics, Multimedia, Sound box",Tomato___Leaf_Mold,0.6575
+version_b,field,1,Apple___Apple_scab,Strawberry___Leaf_scorch,0.8908
+version_b,field,2,Apple___Apple_scab,Potato___Late_blight,0.6296
+version_b,field,3,Apple___Apple_scab,Tomato___Late_blight,0.6235
+version_b,field,4,Apple___Apple_scab,Strawberry___Leaf_scorch,0.9775
+version_b,field,5,Apple___Apple_scab,Apple___Apple_scab,0.9958
+version_b,field,6,Apple___Apple_scab,Corn_(maize)___Northern_Leaf_Blight,0.5605
+version_b,field,7,Apple___Cedar_apple_rust,Grape___Esca_(Black_Measles),0.9966
+version_b,field,8,Apple___Cedar_apple_rust,Apple___Black_rot,1.0000
+version_b,field,9,Apple___Cedar_apple_rust,Apple___Black_rot,0.4723
+version_b,field,10,Apple___Cedar_apple_rust,Tomato___Septoria_leaf_spot,0.5988
+version_b,field,11,Apple___Cedar_apple_rust,Peach___Bacterial_spot,0.4999
+version_b,field,12,Apple___Cedar_apple_rust,Apple___Cedar_apple_rust,0.5434
+version_b,field,13,Apple___healthy,Apple___healthy,0.9971
+version_b,field,14,Apple___healthy,Apple___healthy,0.9945
+version_b,field,15,Apple___healthy,"Pepper,_bell___healthy",0.9655
+version_b,field,16,Apple___healthy,Strawberry___Leaf_scorch,0.7135
+version_b,field,17,Apple___healthy,Blueberry___healthy,0.9075
+version_b,field,18,Apple___healthy,Cherry_(including_sour)___healthy,0.9646
+version_b,field,19,Blueberry___healthy,Tomato___Late_blight,0.9865
+version_b,field,20,Blueberry___healthy,Blueberry___healthy,0.8364
+version_b,field,21,Blueberry___healthy,Tomato___Late_blight,0.6041
+version_b,field,22,Blueberry___healthy,Apple___Apple_scab,0.6768
+version_b,field,23,Blueberry___healthy,Strawberry___Leaf_scorch,0.4665
+version_b,field,24,Blueberry___healthy,"Pepper,_bell___Bacterial_spot",0.9954
+version_b,field,25,Cherry_(including_sour)___healthy,Apple___healthy,0.9993
+version_b,field,26,Cherry_(including_sour)___healthy,"Pepper,_bell___Bacterial_spot",0.9894
+version_b,field,27,Cherry_(including_sour)___healthy,Corn_(maize)___Common_rust_,0.7564
+version_b,field,28,Cherry_(including_sour)___healthy,Raspberry___healthy,0.8862
+version_b,field,29,Cherry_(including_sour)___healthy,Apple___Apple_scab,0.6137
+version_b,field,30,Cherry_(including_sour)___healthy,Strawberry___Leaf_scorch,0.7734
+version_b,field,31,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Northern_Leaf_Blight,0.4568
+version_b,field,32,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9604
+version_b,field,33,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___healthy,0.9684
+version_b,field,34,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9481
+version_b,field,35,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.6241
+version_b,field,36,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Northern_Leaf_Blight,0.3907
+version_b,field,37,Corn_(maize)___Common_rust_,Corn_(maize)___Northern_Leaf_Blight,0.7565
+version_b,field,38,Corn_(maize)___Common_rust_,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.3602
+version_b,field,39,Corn_(maize)___Common_rust_,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9942
+version_b,field,40,Corn_(maize)___Common_rust_,Corn_(maize)___Common_rust_,0.9634
+version_b,field,41,Corn_(maize)___Common_rust_,Corn_(maize)___Northern_Leaf_Blight,0.9721
+version_b,field,42,Corn_(maize)___Common_rust_,Strawberry___Leaf_scorch,0.7578
+version_b,field,43,Corn_(maize)___Northern_Leaf_Blight,Corn_(maize)___Northern_Leaf_Blight,0.9988
+version_b,field,44,Corn_(maize)___Northern_Leaf_Blight,Corn_(maize)___healthy,0.8950
+version_b,field,45,Corn_(maize)___Northern_Leaf_Blight,Corn_(maize)___healthy,0.9098
+version_b,field,46,Corn_(maize)___Northern_Leaf_Blight,Corn_(maize)___Northern_Leaf_Blight,1.0000
+version_b,field,47,Corn_(maize)___Northern_Leaf_Blight,"Pepper,_bell___Bacterial_spot",0.2748
+version_b,field,48,Corn_(maize)___Northern_Leaf_Blight,Corn_(maize)___healthy,0.9949
+version_b,field,49,Grape___Black_rot,Tomato___Septoria_leaf_spot,0.9882
+version_b,field,50,Grape___Black_rot,Grape___Esca_(Black_Measles),0.9999
+version_b,field,51,Grape___Black_rot,Grape___Black_rot,0.9998
+version_b,field,52,Grape___Black_rot,Apple___Black_rot,0.4896
+version_b,field,53,Grape___Black_rot,Grape___Esca_(Black_Measles),0.9929
+version_b,field,54,Grape___Black_rot,Grape___Black_rot,0.9958
+version_b,field,55,Grape___healthy,Grape___healthy,0.9993
+version_b,field,56,Grape___healthy,Apple___Apple_scab,0.6135
+version_b,field,57,Grape___healthy,Grape___healthy,0.8900
+version_b,field,58,Grape___healthy,Tomato___healthy,0.5339
+version_b,field,59,Grape___healthy,Corn_(maize)___healthy,0.3775
+version_b,field,60,Grape___healthy,Grape___Black_rot,0.4115
+version_b,field,61,Peach___healthy,Tomato___Late_blight,0.7087
+version_b,field,62,Peach___healthy,Corn_(maize)___healthy,0.9362
+version_b,field,63,Peach___healthy,"Pepper,_bell___healthy",0.5031
+version_b,field,64,Peach___healthy,Corn_(maize)___healthy,0.9885
+version_b,field,65,Peach___healthy,"Pepper,_bell___Bacterial_spot",0.4923
+version_b,field,66,Peach___healthy,Corn_(maize)___healthy,0.7616
+version_b,field,67,"Pepper,_bell___Bacterial_spot",Potato___Early_blight,0.9931
+version_b,field,68,"Pepper,_bell___Bacterial_spot","Pepper,_bell___Bacterial_spot",0.9991
+version_b,field,69,"Pepper,_bell___Bacterial_spot","Pepper,_bell___Bacterial_spot",0.9996
+version_b,field,70,"Pepper,_bell___Bacterial_spot","Pepper,_bell___Bacterial_spot",0.9956
+version_b,field,71,"Pepper,_bell___Bacterial_spot",Cherry_(including_sour)___Powdery_mildew,0.4135
+version_b,field,72,"Pepper,_bell___Bacterial_spot","Pepper,_bell___Bacterial_spot",0.9997
+version_b,field,73,"Pepper,_bell___healthy","Pepper,_bell___Bacterial_spot",0.5265
+version_b,field,74,"Pepper,_bell___healthy","Pepper,_bell___Bacterial_spot",0.9618
+version_b,field,75,"Pepper,_bell___healthy","Pepper,_bell___Bacterial_spot",0.2908
+version_b,field,76,"Pepper,_bell___healthy",Cherry_(including_sour)___Powdery_mildew,0.9887
+version_b,field,77,"Pepper,_bell___healthy","Pepper,_bell___healthy",0.6435
+version_b,field,78,"Pepper,_bell___healthy",Tomato___Early_blight,0.9881
+version_b,field,79,Potato___Early_blight,Potato___Early_blight,0.9992
+version_b,field,80,Potato___Early_blight,Potato___Early_blight,0.9963
+version_b,field,81,Potato___Early_blight,Tomato___Late_blight,0.9993
+version_b,field,82,Potato___Early_blight,"Pepper,_bell___Bacterial_spot",0.4861
+version_b,field,83,Potato___Early_blight,Peach___Bacterial_spot,0.9972
+version_b,field,84,Potato___Early_blight,Tomato___Septoria_leaf_spot,0.9998
+version_b,field,85,Potato___Late_blight,Potato___Late_blight,0.9982
+version_b,field,86,Potato___Late_blight,Tomato___Septoria_leaf_spot,0.8394
+version_b,field,87,Potato___Late_blight,Potato___Late_blight,1.0000
+version_b,field,88,Potato___Late_blight,Potato___Late_blight,0.6900
+version_b,field,89,Potato___Late_blight,Potato___Late_blight,1.0000
+version_b,field,90,Potato___Late_blight,Potato___Late_blight,0.3956
+version_b,field,91,Raspberry___healthy,Strawberry___Leaf_scorch,0.9602
+version_b,field,92,Raspberry___healthy,Raspberry___healthy,1.0000
+version_b,field,93,Raspberry___healthy,Raspberry___healthy,0.9856
+version_b,field,94,Raspberry___healthy,Strawberry___Leaf_scorch,0.9745
+version_b,field,95,Raspberry___healthy,Raspberry___healthy,0.8489
+version_b,field,96,Raspberry___healthy,Raspberry___healthy,0.9118
+version_b,field,97,Soybean___healthy,Potato___Early_blight,0.9594
+version_b,field,98,Soybean___healthy,Potato___Early_blight,0.9785
+version_b,field,99,Soybean___healthy,Cherry_(including_sour)___healthy,0.3549
+version_b,field,100,Soybean___healthy,"Pepper,_bell___Bacterial_spot",0.3880
+version_b,field,101,Soybean___healthy,Corn_(maize)___healthy,0.9217
+version_b,field,102,Soybean___healthy,Tomato___Late_blight,0.7750
+version_b,field,103,Squash___Powdery_mildew,Squash___Powdery_mildew,0.6853
+version_b,field,104,Squash___Powdery_mildew,Squash___Powdery_mildew,0.8030
+version_b,field,105,Squash___Powdery_mildew,Grape___Black_rot,0.8061
+version_b,field,106,Squash___Powdery_mildew,Tomato___healthy,0.7642
+version_b,field,107,Squash___Powdery_mildew,Corn_(maize)___healthy,0.9024
+version_b,field,108,Squash___Powdery_mildew,Squash___Powdery_mildew,0.9765
+version_b,field,109,Strawberry___healthy,Strawberry___Leaf_scorch,0.9948
+version_b,field,110,Strawberry___healthy,Tomato___healthy,0.8214
+version_b,field,111,Strawberry___healthy,Raspberry___healthy,0.6408
+version_b,field,112,Strawberry___healthy,Apple___Black_rot,0.9302
+version_b,field,113,Strawberry___healthy,Raspberry___healthy,0.7588
+version_b,field,114,Strawberry___healthy,Strawberry___healthy,0.9962
+version_b,field,115,Tomato___Bacterial_spot,Tomato___Early_blight,0.9531
+version_b,field,116,Tomato___Bacterial_spot,Grape___Black_rot,0.7320
+version_b,field,117,Tomato___Bacterial_spot,Grape___Black_rot,0.9989
+version_b,field,118,Tomato___Bacterial_spot,Tomato___Septoria_leaf_spot,0.8510
+version_b,field,119,Tomato___Bacterial_spot,Tomato___Late_blight,0.6102
+version_b,field,120,Tomato___Bacterial_spot,Tomato___Septoria_leaf_spot,0.4789
+version_b,field,121,Tomato___Early_blight,Potato___Late_blight,0.5965
+version_b,field,122,Tomato___Early_blight,"Pepper,_bell___Bacterial_spot",0.5735
+version_b,field,123,Tomato___Early_blight,"Pepper,_bell___Bacterial_spot",0.7700
+version_b,field,124,Tomato___Early_blight,Tomato___Septoria_leaf_spot,0.9291
+version_b,field,125,Tomato___Early_blight,Tomato___Early_blight,0.9987
+version_b,field,126,Tomato___Early_blight,Tomato___Septoria_leaf_spot,0.4009
+version_b,field,127,Tomato___Late_blight,Tomato___Early_blight,0.9170
+version_b,field,128,Tomato___Late_blight,Tomato___Septoria_leaf_spot,0.9892
+version_b,field,129,Tomato___Late_blight,Tomato___Late_blight,0.8379
+version_b,field,130,Tomato___Late_blight,Potato___Late_blight,0.9941
+version_b,field,131,Tomato___Late_blight,Tomato___Late_blight,0.9105
+version_b,field,132,Tomato___Late_blight,Tomato___Late_blight,0.9617
+version_b,field,133,Tomato___Leaf_Mold,Tomato___Late_blight,0.9849
+version_b,field,134,Tomato___Leaf_Mold,Tomato___Late_blight,0.8074
+version_b,field,135,Tomato___Leaf_Mold,"Pepper,_bell___Bacterial_spot",0.4835
+version_b,field,136,Tomato___Leaf_Mold,Tomato___Late_blight,0.9554
+version_b,field,137,Tomato___Leaf_Mold,Tomato___Late_blight,0.7568
+version_b,field,138,Tomato___Leaf_Mold,Tomato___Early_blight,0.8073
+version_b,field,139,Tomato___Septoria_leaf_spot,"Pepper,_bell___Bacterial_spot",0.9900
+version_b,field,140,Tomato___Septoria_leaf_spot,Strawberry___Leaf_scorch,0.9418
+version_b,field,141,Tomato___Septoria_leaf_spot,Tomato___Septoria_leaf_spot,0.9920
+version_b,field,142,Tomato___Septoria_leaf_spot,Tomato___Septoria_leaf_spot,0.9713
+version_b,field,143,Tomato___Septoria_leaf_spot,Potato___Early_blight,0.9997
+version_b,field,144,Tomato___Septoria_leaf_spot,Tomato___Septoria_leaf_spot,0.6420
+version_b,field,145,Tomato___Tomato_Yellow_Leaf_Curl_Virus,Grape___Esca_(Black_Measles),0.5242
+version_b,field,146,Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato___Tomato_Yellow_Leaf_Curl_Virus,0.8979
+version_b,field,147,Tomato___Tomato_Yellow_Leaf_Curl_Virus,Corn_(maize)___healthy,0.8853
+version_b,field,148,Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato___Tomato_Yellow_Leaf_Curl_Virus,0.8516
+version_b,field,149,Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato___Tomato_Yellow_Leaf_Curl_Virus,0.6121
+version_b,field,150,Tomato___Tomato_Yellow_Leaf_Curl_Virus,Squash___Powdery_mildew,0.8408
+version_b,field,151,Tomato___Tomato_mosaic_virus,Tomato___healthy,0.8820
+version_b,field,152,Tomato___Tomato_mosaic_virus,Grape___Esca_(Black_Measles),0.4228
+version_b,field,153,Tomato___Tomato_mosaic_virus,Tomato___Septoria_leaf_spot,0.3986
+version_b,field,154,Tomato___Tomato_mosaic_virus,Tomato___Leaf_Mold,0.9989
+version_b,field,155,Tomato___Tomato_mosaic_virus,Grape___Black_rot,0.9858
+version_b,field,156,Tomato___Tomato_mosaic_virus,Squash___Powdery_mildew,0.8131
+version_b,field,157,Tomato___healthy,Tomato___healthy,0.7225
+version_b,field,158,Tomato___healthy,Grape___Esca_(Black_Measles),0.7937
+version_b,field,159,Tomato___healthy,Blueberry___healthy,0.8757
+version_b,field,160,Tomato___healthy,Tomato___Target_Spot,0.6585
+version_b,field,161,Tomato___healthy,Tomato___Septoria_leaf_spot,0.5803
+version_b,field,162,Tomato___healthy,Squash___Powdery_mildew,0.4468
+version_b,out_of_scope,1,Salix bebbiana,"Pepper,_bell___Bacterial_spot",0.4439
+version_b,out_of_scope,2,Mazus miquelii,Strawberry___Leaf_scorch,0.7014
+version_b,out_of_scope,3,Apium prostratum,"Pepper,_bell___Bacterial_spot",1.0000
+version_b,out_of_scope,4,Acer platanoides,Strawberry___Leaf_scorch,0.6154
+version_b,out_of_scope,5,Ficaria verna,Peach___Bacterial_spot,0.5622
+version_b,out_of_scope,6,Lindera benzoin,Peach___Bacterial_spot,0.4782
+version_b,out_of_scope,7,Viburnum sieboldii,Tomato___Septoria_leaf_spot,0.5509
+version_b,out_of_scope,8,Geranium robertianum,Grape___Esca_(Black_Measles),0.6748
+version_b,out_of_scope,9,Betonica officinalis,Strawberry___Leaf_scorch,0.6914
+version_b,out_of_scope,10,Causonis japonica,Soybean___healthy,0.8922
+version_b,out_of_scope,11,Viola arvensis,Strawberry___Leaf_scorch,0.6059
+version_b,out_of_scope,12,Elaeagnus umbellata,Strawberry___Leaf_scorch,0.5189
+version_b,out_of_scope,13,Eurybia radulina,Strawberry___Leaf_scorch,0.4016
+version_b,out_of_scope,14,Frangula alnus,Grape___Black_rot,0.6537
+version_b,out_of_scope,15,Trifolium repens,Strawberry___Leaf_scorch,0.8737
+version_b,out_of_scope,16,Rhododendron periclymenoides,Cherry_(including_sour)___healthy,0.5222
+version_b,out_of_scope,17,Asarum arifolium,Tomato___Late_blight,0.9867
+version_b,out_of_scope,18,Lamium album,Tomato___Target_Spot,0.8963
+version_b,out_of_scope,19,Ilex opaca,Apple___Black_rot,0.9460
+version_b,out_of_scope,20,Pistacia lentiscus,Tomato___Septoria_leaf_spot,0.5335
+version_b,out_of_scope,21,Arum italicum,Strawberry___Leaf_scorch,0.4658
+version_b,out_of_scope,22,Rumex obtusifolius,Tomato___Early_blight,0.7607
+version_b,out_of_scope,23,Arisaema triphyllum,Corn_(maize)___healthy,0.9990
+version_b,out_of_scope,24,Quercus mongolica,Tomato___Early_blight,0.8775
+version_b,out_of_scope,25,Euphorbia commutata,"Pepper,_bell___Bacterial_spot",0.9514
+version_b,out_of_scope,26,Ailanthus altissima,Apple___Black_rot,0.6178
+version_b,out_of_scope,27,Mitchella repens,Tomato___Late_blight,0.8558
+version_b,out_of_scope,28,Coleus barbatus,Strawberry___Leaf_scorch,0.8159
+version_b,out_of_scope,29,Apocynum cannabinum,Cherry_(including_sour)___healthy,0.4893
+version_b,out_of_scope,30,Rhus virens,"Pepper,_bell___Bacterial_spot",0.4956
+version_b,out_of_scope,31,Plantago coronopus,Tomato___Early_blight,0.7122
+version_b,out_of_scope,32,Maianthemum canadense,Cherry_(including_sour)___healthy,0.6707
+version_b,out_of_scope,33,Pennantia corymbosa,Cherry_(including_sour)___Powdery_mildew,0.9936
+version_b,out_of_scope,34,Capsella bursa-pastoris,Tomato___Target_Spot,0.4243
+version_b,out_of_scope,35,Corylus avellana,Strawberry___Leaf_scorch,0.9950
+version_b,out_of_scope,36,Mallotus japonicus,Cherry_(including_sour)___Powdery_mildew,0.8735
+version_b,out_of_scope,37,Argentina anserina,Corn_(maize)___healthy,0.4306
+version_b,out_of_scope,38,Medeola virginiana,Strawberry___Leaf_scorch,0.9466
+version_b,out_of_scope,39,Paris quadrifolia,Tomato___Target_Spot,0.9734
+version_b,out_of_scope,40,Croton fruticulosus,Tomato___Late_blight,0.5440
+version_b,out_of_scope,41,Veronica persica,Tomato___Septoria_leaf_spot,0.9304
+version_b,out_of_scope,42,Hydrocotyle tripartita,Apple___Black_rot,0.8888
+version_b,out_of_scope,43,Searsia lucida,Cherry_(including_sour)___healthy,0.9315
+version_b,out_of_scope,44,Apocynum venetum,Strawberry___Leaf_scorch,0.9914
+version_b,out_of_scope,45,Toxicodendron rydbergii,Peach___Bacterial_spot,0.9046
+version_b,out_of_scope,46,Koelreuteria paniculata,Cherry_(including_sour)___Powdery_mildew,0.3962
+version_b,out_of_scope,47,Toxicodendron radicans,Peach___Bacterial_spot,0.3444
+version_b,out_of_scope,48,Prunella vulgaris,Strawberry___Leaf_scorch,0.8804
+version_b,out_of_scope,49,Maytenus procumbens,Tomato___Late_blight,0.5033
+version_b,out_of_scope,50,Platanus occidentalis,"Pepper,_bell___Bacterial_spot",0.8298
+version_b,out_of_scope,51,Acalypha indica,Tomato___Septoria_leaf_spot,0.6293
+version_b,out_of_scope,52,Juglans nigra,Squash___Powdery_mildew,0.5289
+version_b,out_of_scope,53,Geranium lucidum,Grape___Black_rot,0.7918
+version_b,out_of_scope,54,Myrica gale,Peach___Bacterial_spot,0.4540
+version_b,out_of_scope,55,Brunnera macrophylla,Strawberry___Leaf_scorch,0.9775
+version_b,out_of_scope,56,Acer negundo,Cherry_(including_sour)___Powdery_mildew,0.5399
+version_b,out_of_scope,57,Toxicodendron diversilobum,Tomato___healthy,0.9997
+version_b,out_of_scope,58,Urtica urens,Grape___Black_rot,0.8796
+version_b,out_of_scope,59,Cynanchum laeve,Tomato___healthy,0.6476
+version_b,out_of_scope,60,Lamium galeobdolon,Grape___Black_rot,0.9718
+version_b,out_of_scope,61,Ribes cereum,Grape___healthy,0.5222
+version_b,out_of_scope,62,Ribes glandulosum,Tomato___Septoria_leaf_spot,0.7887
+version_b,out_of_scope,63,Oxalis purpurea,Apple___Black_rot,0.9952
+version_b,out_of_scope,64,Claytonia perfoliata,Corn_(maize)___healthy,0.9693
+version_b,out_of_scope,65,Chimaphila maculata,Grape___Esca_(Black_Measles),0.9599
+version_b,out_of_scope,66,Potentilla recta,Strawberry___Leaf_scorch,0.9930
+version_b,out_of_scope,67,Arctostaphylos crustacea,Tomato___Septoria_leaf_spot,0.7214
+version_b,out_of_scope,68,Nandina domestica,Tomato___Target_Spot,0.3908
+version_b,out_of_scope,69,Plantago major,Apple___Black_rot,0.6020
+version_b,out_of_scope,70,Perilla frutescens,Strawberry___Leaf_scorch,0.3809
+version_b,out_of_scope,71,Geum macrophyllum,Corn_(maize)___healthy,0.8623
+version_b,out_of_scope,72,Pseudopanax arboreus,Tomato___Early_blight,0.5087
+version_b,out_of_scope,73,Salix planifolia,"Pepper,_bell___Bacterial_spot",0.6778
+version_b,out_of_scope,74,Berberis thunbergii,Tomato___Septoria_leaf_spot,0.5849
+version_b,out_of_scope,75,Aquilegia canadensis,Grape___Esca_(Black_Measles),0.9637
+version_b,out_of_scope,76,Pueraria montana,Tomato___healthy,0.6935
+version_b,out_of_scope,77,Lilium auratum,Grape___Esca_(Black_Measles),0.9757
+version_b,out_of_scope,78,Euphorbia lathyris,Tomato___Early_blight,0.9829
+version_b,out_of_scope,79,Acer pseudoplatanus,Grape___Black_rot,0.9970
+version_b,out_of_scope,80,Oxalis acetosella,Apple___Black_rot,0.9630
+version_b,out_of_scope,81,Fagus grandifolia,Apple___Apple_scab,0.5966
+version_b,out_of_scope,82,Lycopus europaeus,"Pepper,_bell___Bacterial_spot",0.9983
+version_b,out_of_scope,83,Scutellaria lateriflora,Tomato___Late_blight,0.5284
+version_b,out_of_scope,84,Chamaenerion angustifolium,Cherry_(including_sour)___Powdery_mildew,0.3766
+version_b,out_of_scope,85,Erechtites hieraciifolius,Corn_(maize)___healthy,0.8547
+version_b,out_of_scope,86,Clintonia uniflora,Cherry_(including_sour)___healthy,0.5525
+version_b,out_of_scope,87,Allium triquetrum,Corn_(maize)___healthy,0.7715
+version_b,out_of_scope,88,Veronica officinalis,Cherry_(including_sour)___Powdery_mildew,0.8262
+version_b,out_of_scope,89,Aristolochia baetica,"Pepper,_bell___Bacterial_spot",0.6888
+version_b,out_of_scope,90,Trifolium campestre,Corn_(maize)___healthy,0.9121
+version_b,out_of_scope,91,Cardamine hirsuta,Strawberry___Leaf_scorch,0.7540
+version_b,out_of_scope,92,Clematis occidentalis,Strawberry___Leaf_scorch,0.7404
+version_b,out_of_scope,93,Potentilla reptans,Strawberry___Leaf_scorch,0.9595
+version_b,out_of_scope,94,Ostrya virginiana,Peach___Bacterial_spot,0.5962
+version_b,out_of_scope,95,Tarchonanthus littoralis,Strawberry___Leaf_scorch,0.7064
+version_b,out_of_scope,96,Cirsium vulgare,Strawberry___Leaf_scorch,0.9547
+version_b,out_of_scope,97,Heliotropium indicum,Tomato___Septoria_leaf_spot,0.8173
+version_b,out_of_scope,98,Ipomoea cordatotriloba,Strawberry___Leaf_scorch,0.7435
+version_b,out_of_scope,99,Populus deltoides,Apple___Black_rot,0.3494
+version_b,out_of_scope,100,Anemonoides ranunculoides,Grape___Black_rot,0.4698
+version_b,out_of_scope,101,Alliaria petiolata,Tomato___Septoria_leaf_spot,0.9973
+version_b,out_of_scope,102,Anemone edwardsiana,Grape___Black_rot,0.6682
+version_b,out_of_scope,103,Ulmus americana,Cherry_(including_sour)___healthy,0.5217
+version_b,out_of_scope,104,Menispermum canadense,"Pepper,_bell___Bacterial_spot",0.8676
+version_b,out_of_scope,105,Lithospermum canescens,Strawberry___Leaf_scorch,0.5536
+version_b,out_of_scope,106,Microstegium vimineum,Corn_(maize)___healthy,0.9939
+version_b,out_of_scope,107,Fraxinus nigra,Corn_(maize)___healthy,0.9152
+version_b,out_of_scope,108,Carduus pycnocephalus,Grape___Black_rot,0.9940
+version_b,out_of_scope,109,Tanacetum vulgare,Strawberry___Leaf_scorch,0.9995
+version_b,out_of_scope,110,Salvia sclarea,Strawberry___Leaf_scorch,0.9999
+version_b,out_of_scope,111,Malva neglecta,Strawberry___Leaf_scorch,0.7840
+version_b,out_of_scope,112,Ilex aquifolium,Grape___Esca_(Black_Measles),0.9482
+version_b,out_of_scope,113,Stylidium productum,Strawberry___Leaf_scorch,0.9916
+version_b,out_of_scope,114,Viola blanda,Tomato___Early_blight,0.8106
+version_b,out_of_scope,115,Hydrocotyle heteromeria,Grape___Black_rot,0.9846
+version_b,out_of_scope,116,Gaultheria procumbens,Strawberry___Leaf_scorch,0.9332
+version_b,out_of_scope,117,Scleranthus perennis,Strawberry___Leaf_scorch,0.8332
+version_b,out_of_scope,118,Malva thuringiaca,Tomato___Late_blight,0.5192
+version_b,out_of_scope,119,Carex stipata,Corn_(maize)___healthy,0.9849
+version_b,out_of_scope,120,Bistorta vivipara,Strawberry___Leaf_scorch,0.9543
+version_b,out_of_scope,121,"Animal, Boston terrier, Bulldog, Carnivore",Tomato___Tomato_Yellow_Leaf_Curl_Virus,0.5106
+version_b,out_of_scope,122,"Alaskan malamute, Canadian eskimo dog, Czechoslovakian wolfdog, Dog",Apple___Black_rot,0.8751
+version_b,out_of_scope,123,"Antique car, Auto part, Automotive exterior, Building",Tomato___Septoria_leaf_spot,0.9746
+version_b,out_of_scope,124,"Basic pump, Clothing, Fashion accessory, Footwear",Apple___Apple_scab,0.5788
+version_b,out_of_scope,125,"Antique car, Automotive design, Car, Luxury vehicle",Tomato___Septoria_leaf_spot,0.9549
+version_b,out_of_scope,126,"Auto part, Land vehicle, Transport, Vehicle",Tomato___Septoria_leaf_spot,0.5884
+version_b,out_of_scope,127,"Chihuahua, Dog, Dog breed, Pet",Apple___Apple_scab,0.5989
+version_b,out_of_scope,128,"Automotive exterior, Bumper, Car, Door",Tomato___Leaf_Mold,0.3102
+version_b,out_of_scope,129,"Animal, Beak, Brown, Chicken",Peach___Bacterial_spot,0.9327
+version_b,out_of_scope,130,"Blue, Building, Door, Facade",Raspberry___healthy,0.5102
+version_b,out_of_scope,131,"Birthday cake, Buttercream, Cake, Candy",Apple___Black_rot,0.5205
+version_b,out_of_scope,132,"Boat, Ship, Watercraft",Corn_(maize)___healthy,0.6752
+version_b,out_of_scope,133,"Animal sports, Borzoi, Dog, Dog sports",Corn_(maize)___healthy,0.9978
+version_b,out_of_scope,134,"Auto part, Automotive design, Automotive exterior, Bumper",Tomato___Leaf_Mold,0.8813
+version_b,out_of_scope,135,"Red, Water tank",Corn_(maize)___healthy,0.4422
+version_b,out_of_scope,136,"Animal, Bridle, Halter, Horse",Apple___healthy,0.6217
+version_b,out_of_scope,137,"Antique car, Automotive exterior, Car, Luxury vehicle",Soybean___healthy,0.8787
+version_b,out_of_scope,138,"Blue, Clothing, Costume, Land vehicle",Apple___Black_rot,0.9682
+version_b,out_of_scope,139,"Bread, Breakfast, Cuisine, Dairy Product",Corn_(maize)___Northern_Leaf_Blight,0.9585
+version_b,out_of_scope,140,"Curly coated retriever, Dog, Dog breed, Miniature Poodle",Apple___Black_rot,0.9949
+version_b,out_of_scope,141,"Beak, Bird of prey, Buzzard, Eagle",Tomato___Early_blight,0.2287
+version_b,out_of_scope,142,"Auto part, Machine, Tire, Wheel",Tomato___Septoria_leaf_spot,0.6873
+version_b,out_of_scope,143,"Automotive design, Automotive exterior, Bumper, Car",Grape___Esca_(Black_Measles),0.5653
+version_b,out_of_scope,144,"Building, Floor, Garage door, Property",Apple___Cedar_apple_rust,0.8443
+version_b,out_of_scope,145,"Cookware and bakeware, Cuisine, Dish, Meat",Tomato___Late_blight,0.9148
+version_b,out_of_scope,146,"Cabinetry, Countertop, Drawer, Floor",Tomato___Bacterial_spot,0.9070
+version_b,out_of_scope,147,"Bread, Cake, Cuisine, Dish",Potato___Late_blight,0.9123
+version_b,out_of_scope,148,"Decor, Furniture, Globe, Illustration",Grape___Esca_(Black_Measles),0.6210
+version_b,out_of_scope,149,"Art, Carving, Door handle, Door knocker",Grape___Esca_(Black_Measles),0.9837
+version_b,out_of_scope,150,"Auto part, Automotive exterior, Car, Compact car",Tomato___Leaf_Mold,0.7656
+version_b,out_of_scope,151,"Aerospace engineering, Aircraft, Machine, Satellite",Grape___Esca_(Black_Measles),0.8104
+version_b,out_of_scope,152,"Baked goods, Breakfast, Cuisine, Dairy Product","Pepper,_bell___Bacterial_spot",0.9409
+version_b,out_of_scope,153,"Green, Pin",Apple___Apple_scab,0.4126
+version_b,out_of_scope,154,"Car, Classic car, Compact car, Executive car",Tomato___Septoria_leaf_spot,0.9096
+version_b,out_of_scope,155,"Air force, Air show, Aircraft engine, Airline",Tomato___Septoria_leaf_spot,0.9064
+version_b,out_of_scope,156,"Boat, Dinghy, Dinghy sailing, Keelboat",Tomato___Septoria_leaf_spot,0.4418
+version_b,out_of_scope,157,"Building, Chimney, Landmark",Tomato___healthy,0.9056
+version_b,out_of_scope,158,"Australian cattle dog, Close-up, Dog, Dog breed",Apple___Black_rot,0.9819
+version_b,out_of_scope,159,"Filling station, Sign",Tomato___Leaf_Mold,0.5668
+version_b,out_of_scope,160,"Auto part, Automotive exterior, Bumper, Car","Pepper,_bell___Bacterial_spot",0.3907
+version_b,out_of_scope,161,"Baking, Bread, Cinnamon roll, Cuisine",Potato___Early_blight,0.6080
+version_b,out_of_scope,162,"Automotive design, Automotive exterior, Bumper, Car",Tomato___Septoria_leaf_spot,0.7516
+version_b,out_of_scope,163,"Beauty, Bottle, Green, Red",Peach___Bacterial_spot,0.9073
+version_b,out_of_scope,164,"Animal, Beak, Bird, Fauna",Grape___Esca_(Black_Measles),0.5320
+version_b,out_of_scope,165,"Antique car, Auto show, Car, Classic car",Tomato___Septoria_leaf_spot,0.6900
+version_b,out_of_scope,166,"Baboon, Monkey, Old world monkey",Tomato___Bacterial_spot,0.4326
+version_b,out_of_scope,167,"Carnivore, Dog, Dog breed, Drentse patrijshond",Apple___Black_rot,0.9936
+version_b,out_of_scope,168,"Boat, Flagship, Frigate, Galleon",Tomato___healthy,0.4909
+version_b,out_of_scope,169,"Aircraft engine, Airliner, Airplane, Aviation",Tomato___Bacterial_spot,0.6263
+version_b,out_of_scope,170,"1957 chevrolet, Antique car, Automotive exterior, Car",Tomato___Septoria_leaf_spot,0.8530
+version_b,out_of_scope,171,"Art, Conch (Musical Instrument), Conch (Shell), Shell",Corn_(maize)___Common_rust_,0.7211
+version_b,out_of_scope,172,"Antique car, Car, Classic car, Land vehicle",Tomato___Septoria_leaf_spot,0.6822
+version_b,out_of_scope,173,"Caffè macchiato, Café au lait, Coffee (drink), Coffee cup",Corn_(maize)___healthy,0.6461
+version_b,out_of_scope,174,"Auto part, Automotive exterior, Jeep cj, Land vehicle",Soybean___healthy,0.4204
+version_b,out_of_scope,175,"Home appliance, Kettle, Metal, Teapot",Tomato___Late_blight,0.6401
+version_b,out_of_scope,176,"Beak, Bird, Fauna, Shorebird",Apple___Black_rot,0.9827
+version_b,out_of_scope,177,"Dhole, Fauna, Fox, Jackal",Apple___Black_rot,0.9481
+version_b,out_of_scope,178,"Hardwood, Table, Wood, Wood stain","Pepper,_bell___healthy",0.5528
+version_b,out_of_scope,179,"Electrical network, Electronics, Machine",Tomato___Septoria_leaf_spot,0.7989
+version_b,out_of_scope,180,"Baking, Bread, Brioche, Challah",Strawberry___Leaf_scorch,0.3646
+version_b,out_of_scope,181,"Carnivore, Fauna, Lemur, Mammal",Tomato___Septoria_leaf_spot,0.8347
+version_b,out_of_scope,182,"Art, Clothing, Fashion accessory, Pattern",Corn_(maize)___Northern_Leaf_Blight,0.5147
+version_b,out_of_scope,183,"Electrical connector, Electronic device",Peach___Bacterial_spot,0.9997
+version_b,out_of_scope,184,"Antique car, Automotive design, Automotive exterior, Car",Tomato___Septoria_leaf_spot,0.3086
+version_b,out_of_scope,185,"Board game, Chess, Chessboard, Game",Cherry_(including_sour)___healthy,0.3618
+version_b,out_of_scope,186,"Belt, Black, Dog, Dog breed",Apple___Black_rot,0.9850
+version_b,out_of_scope,187,"Domestic rabbit, Fauna, Hare, Pet",Cherry_(including_sour)___healthy,0.7270
+version_b,out_of_scope,188,"Banitsa, Cake, Cuisine, Dessert",Strawberry___Leaf_scorch,0.9772
+version_b,out_of_scope,189,"Animal, Beak, Bird, Fauna",Apple___Black_rot,0.7202
+version_b,out_of_scope,190,"Close-up, Iron (Material)",Apple___Black_rot,0.8053
+version_b,out_of_scope,191,"Auto part, Automotive exterior, Building, Bumper",Tomato___Bacterial_spot,0.6478
+version_b,out_of_scope,192,"Art, Bed, Cabin, Cabinetry",Apple___Black_rot,0.5175
+version_b,out_of_scope,193,"Cuisine, Dessert, Dish, Food",Strawberry___Leaf_scorch,0.5005
+version_b,out_of_scope,194,"Big cats, Fauna, Snow leopard, Tiger",Tomato___Tomato_Yellow_Leaf_Curl_Virus,0.8936
+version_b,out_of_scope,195,"Affogato, Caffè macchiato, Café au lait, Cappuccino",Strawberry___Leaf_scorch,0.3827
+version_b,out_of_scope,196,"Art, Blouse, Clothing, Knitting",Grape___Esca_(Black_Measles),0.9548
+version_b,out_of_scope,197,"Box turtle, Common snapping turtle, Fauna, Marine biology",Tomato___Late_blight,0.9038
+version_b,out_of_scope,198,"Alcoholic beverage, Champagne stemware, Cocktail, Drink",Strawberry___Leaf_scorch,0.6869
+version_b,out_of_scope,199,"Metal, Steel, Tin can",Tomato___Late_blight,0.6824
+version_b,out_of_scope,200,"Electronic device, Electronics, Multimedia, Sound box",Tomato___Leaf_Mold,0.5255
