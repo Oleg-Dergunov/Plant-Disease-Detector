@@ -14,7 +14,8 @@ class User(db.Model):
     )
 
     id = db.Column(db.Integer, primary_key=True)
-    google_id = db.Column(db.String(255), unique=True, nullable=False)
+    # Empty until the first sign-in, so an admin can create a user by email
+    google_id = db.Column(db.String(255), unique=True, nullable=True)
     email = db.Column(db.String(255), unique=True, nullable=False)
     name = db.Column(db.String(120))
     role = db.Column(db.String(20), nullable=False, default="user")
@@ -31,9 +32,15 @@ class User(db.Model):
 
 class Check(db.Model):
     __tablename__ = "checks"
+    __table_args__ = (
+        db.CheckConstraint(
+            "status IN ('ok', 'low_confidence', 'other', 'recognition_only')",
+            name="valid_check_status",
+        ),
+    )
 
     id = db.Column(db.Integer, primary_key=True)
-    user_id = db.Column(db.Integer, db.ForeignKey("users.id"), nullable=False)
+    user_id = db.Column(db.Integer, db.ForeignKey("users.id", ondelete="CASCADE"), nullable=False)
     label = db.Column(db.String(100), nullable=False)
     confidence = db.Column(db.Float, nullable=False)
     status = db.Column(db.String(20), nullable=False)
@@ -52,7 +59,8 @@ class Rating(db.Model):
     )
 
     id = db.Column(db.Integer, primary_key=True)
-    check_id = db.Column(db.Integer, db.ForeignKey("checks.id"), unique=True, nullable=False)
+    check_id = db.Column(db.Integer, db.ForeignKey("checks.id", ondelete="CASCADE"),
+                         unique=True, nullable=False)
     stars = db.Column(db.Integer, nullable=False)
     review = db.Column(db.Text)
     created_at = db.Column(db.DateTime, nullable=False, default=utc_now)
@@ -63,18 +71,21 @@ class Rating(db.Model):
 class Submission(db.Model):
     __tablename__ = "submissions"
     __table_args__ = (
-        db.CheckConstraint("status IN ('pending', 'approved', 'rejected')", name="valid_status"),
+        db.CheckConstraint("status IN ('pending', 'approved', 'rejected')",
+                           name="valid_submission_status"),
     )
 
     id = db.Column(db.Integer, primary_key=True)
     # Set to NULL when approved, so the photo is no longer linked to the person
-    user_id = db.Column(db.Integer, db.ForeignKey("users.id"), nullable=True)
+    user_id = db.Column(db.Integer, db.ForeignKey("users.id", ondelete="CASCADE"), nullable=True)
     image_path = db.Column(db.String(255), nullable=False)
     suggested_label = db.Column(db.String(100))
     final_label = db.Column(db.String(100))
     status = db.Column(db.String(20), nullable=False, default="pending")
     consent_at = db.Column(db.DateTime, nullable=False)  # proof of consent
-    reviewed_by = db.Column(db.Integer, db.ForeignKey("users.id"), nullable=True)
+    # If the expert's account is deleted, the review stays but the reviewer is cleared
+    reviewed_by = db.Column(db.Integer, db.ForeignKey("users.id", ondelete="SET NULL"),
+                            nullable=True)
     reviewed_at = db.Column(db.DateTime)
     created_at = db.Column(db.DateTime, nullable=False, default=utc_now)
 

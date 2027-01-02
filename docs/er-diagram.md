@@ -11,7 +11,7 @@ erDiagram
 
     USERS {
         int id PK
-        string google_id UK "from Google sign-in"
+        string google_id UK "empty until first sign-in"
         string email UK
         string name
         string role "user, expert or admin"
