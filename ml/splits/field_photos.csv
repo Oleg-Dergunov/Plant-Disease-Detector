@@ -1,0 +1,163 @@
+class,plantdoc_file
+Apple___Apple_scab,train/Apple Scab Leaf/01Apple-scab-2-Venturia-inaequalis.ashx?w=600&h=408&bc=ffffff.jpg
+Apple___Apple_scab,test/Apple Scab Leaf/1b321015-6e33-4f18-aade-888f4383fe92.jpeg.jpg
+Apple___Apple_scab,train/Apple Scab Leaf/applescab.jpg
+Apple___Apple_scab,train/Apple Scab Leaf/AppleScab03.jpg
+Apple___Apple_scab,train/Apple Scab Leaf/apple-scab_figure-2.jpg
+Apple___Apple_scab,train/Apple Scab Leaf/image0002.jpg
+Apple___Cedar_apple_rust,test/Apple rust leaf/185161-004-EAF28842.jpg
+Apple___Cedar_apple_rust,train/Apple rust leaf/Figure-3.-Aecial-projections-on-the-underside-of-an-apple-leaf-with-cedar-apple-rust-disease-.jpg
+Apple___Cedar_apple_rust,train/Apple rust leaf/cedar_apple_rust_leaf.jpg
+Apple___Cedar_apple_rust,train/Apple rust leaf/apple-rust-disease_10_845384767.jpg
+Apple___Cedar_apple_rust,train/Apple rust leaf/CAR1.jpg
+Apple___Cedar_apple_rust,test/Apple rust leaf/20130519cedarapplerust.jpg
+Apple___healthy,train/Apple leaf/Dwarf-Apple-Pink-Lady-2545.jpeg.jpg
+Apple___healthy,test/Apple leaf/20180511_091133-24l1vhg-e1526047988236.jpg
+Apple___healthy,train/Apple leaf/malus-floribunda-le-amoro2-a.jpg
+Apple___healthy,train/Apple leaf/CRABAPPLE_leaves.jpg
+Apple___healthy,train/Apple leaf/Apple_tree_leaf_J1.jpg
+Apple___healthy,test/Apple leaf/20180511_091252-1gy5xf5-e1526048000596.jpg
+Blueberry___healthy,train/Blueberry leaf/IMG_5310.JPG.jpg
+Blueberry___healthy,test/Blueberry leaf/vaccinium_angustifolium_leaf2.JPG.jpg
+Blueberry___healthy,train/Blueberry leaf/blueberryleaves.jpg
+Blueberry___healthy,train/Blueberry leaf/vaccinium-corymbosum-le-mlovit.jpg
+Blueberry___healthy,train/Blueberry leaf/SmzpflTl.jpg
+Blueberry___healthy,train/Blueberry leaf/Copy+of+Vaccinium---.JPG.jpg
+Cherry_(including_sour)___healthy,train/Cherry leaf/1b9155649757248759cdbe7d83cc94c0.jpg
+Cherry_(including_sour)___healthy,train/Cherry leaf/img_3088.jpg
+Cherry_(including_sour)___healthy,train/Cherry leaf/CHERRY_CHOKE_leaves.jpg
+Cherry_(including_sour)___healthy,train/Cherry leaf/Leaf%20cherry1.JPG.jpg
+Cherry_(including_sour)___healthy,test/Cherry leaf/prunus-virginiana-le-gmittelhauser.jpg
+Cherry_(including_sour)___healthy,train/Cherry leaf/02b13cea19417b15cf3d6ff534aa7ea653ad783094a60_1260x1260.jpg
+Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,train/Corn Gray leaf spot/IMG_1359.JPG.jpg
+Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,train/Corn Gray leaf spot/2013Corn_GrayLeaf_0820_0003.JPG.jpg
+Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,train/Corn Gray leaf spot/cp_A-325_gray_leaf_spot_article.jpg
+Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,train/Corn Gray leaf spot/gray%20leaf%20spot.jpg
+Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,train/Corn Gray leaf spot/gray_leaf_spot.jpg
+Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,train/Corn Gray leaf spot/IMG_5251.jpg
+Corn_(maize)___Common_rust_,train/Corn rust leaf/imag4090.jpg
+Corn_(maize)___Common_rust_,train/Corn rust leaf/sevc.jpg
+Corn_(maize)___Common_rust_,train/Corn rust leaf/corn-common-rust-f5-R.jpg
+Corn_(maize)___Common_rust_,train/Corn rust leaf/swcdg3.jpg
+Corn_(maize)___Common_rust_,train/Corn rust leaf/commonrust2-1024x768.jpg
+Corn_(maize)___Common_rust_,train/Corn rust leaf/sweetcorn_Rust-3_zoom.jpg
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/leafblightcorn.jpg
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/corn-northern-corn-leaf-blight-f6.jpg
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/fi00245.JPG.jpg
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/Northern-leaf-blight-in-corn.jpg
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/Corn020Fig2.jpg
+Corn_(maize)___Northern_Leaf_Blight,train/Corn leaf blight/Fig1_Northern_corn_leaf_blight.JPG.jpg
+Grape___Black_rot,train/grape leaf black rot/fungus_rust.jpg
+Grape___Black_rot,train/grape leaf black rot/black-rot-of-grape_figure-1.jpg
+Grape___Black_rot,train/grape leaf black rot/DCDl_p8UQAAf2hP.jpg
+Grape___Black_rot,train/grape leaf black rot/black_rot_1.jpg
+Grape___Black_rot,train/grape leaf black rot/000gb.jpg
+Grape___Black_rot,train/grape leaf black rot/Black_Rot_of_Grapes1167.jpg
+Grape___healthy,test/grape leaf/latest?cb=20100621160325.jpg
+Grape___healthy,train/grape leaf/grape-leaves1.jpg
+Grape___healthy,test/grape leaf/0000.jpg
+Grape___healthy,train/grape leaf/grape_leaf_1_bg_20090621.jpg
+Grape___healthy,test/grape leaf/grapes-leaves.jpg
+Grape___healthy,train/grape leaf/Grolleau_noir_leaves.jpg
+Peach___healthy,train/Peach leaf/1737796_orig.jpg
+Peach___healthy,train/Peach leaf/Peach_leaves_raw.jpg
+Peach___healthy,train/Peach leaf/P1015750.JPG.jpg
+Peach___healthy,train/Peach leaf/peach-1024x754.jpg
+Peach___healthy,train/Peach leaf/0052.jpg
+Peach___healthy,train/Peach leaf/Peach-Leaf.jpg
+"Pepper,_bell___Bacterial_spot",train/Bell_pepper leaf spot/GX3DYbwOynSj6HftBUajAw_m.jpg
+"Pepper,_bell___Bacterial_spot",train/Bell_pepper leaf spot/Bacterial-spot-symptoms-on-pepper-leaves-for-web.jpg
+"Pepper,_bell___Bacterial_spot",train/Bell_pepper leaf spot/image_original.jpeg?1472603885.jpg
+"Pepper,_bell___Bacterial_spot",train/Bell_pepper leaf spot/BacterialSpot10.jpg
+"Pepper,_bell___Bacterial_spot",train/Bell_pepper leaf spot/image_300x300%2523.jpeg?1472603886.jpg
+"Pepper,_bell___Bacterial_spot",test/Bell_pepper leaf spot/00.jpg
+"Pepper,_bell___healthy",test/Bell_pepper leaf/IMG_1629.JPG?1507122477.jpg
+"Pepper,_bell___healthy",train/Bell_pepper leaf/e8199bb0e4a7edf94351ca07a5aadc06.jpg
+"Pepper,_bell___healthy",train/Bell_pepper leaf/ee4ab32985e0f26d556ab9d6ac7d0a35.jpg
+"Pepper,_bell___healthy",train/Bell_pepper leaf/2477703364_0c94646b48.jpg
+"Pepper,_bell___healthy",train/Bell_pepper leaf/Bell-pepper-leaves.jpg
+"Pepper,_bell___healthy",train/Bell_pepper leaf/M7JV1.jpg
+Potato___Early_blight,train/Potato leaf early blight/alternaria%20%2824%29.JPG.jpg
+Potato___Early_blight,train/Potato leaf early blight/early-blight-2.jpg
+Potato___Early_blight,train/Potato leaf early blight/15hrt15a1f1.jpg
+Potato___Early_blight,test/Potato leaf early blight/potatobd001.jpg
+Potato___Early_blight,train/Potato leaf early blight/potatoearlyblightcloseup_pdc.jpg
+Potato___Early_blight,train/Potato leaf early blight/potato_early-blight_05_zoom.jpg
+Potato___Late_blight,train/Potato leaf late blight/460_1600.jpg
+Potato___Late_blight,train/Potato leaf late blight/lb4_l.jpg
+Potato___Late_blight,train/Potato leaf late blight/late-blight-lesions-potato-leaf-miller-research-809.jpg
+Potato___Late_blight,train/Potato leaf late blight/potato_late-blight_05_zoom.jpg
+Potato___Late_blight,train/Potato leaf late blight/potato_late-blight_07_zoom.jpg
+Potato___Late_blight,train/Potato leaf late blight/Late-Blight-336x437.jpg
+Raspberry___healthy,train/Raspberry leaf/img_0509.jpg
+Raspberry___healthy,train/Raspberry leaf/product_red-raspberry-leaf-512x384.jpg
+Raspberry___healthy,train/Raspberry leaf/village-herbals-bulk-herbs-raspberry-leaves.jpg
+Raspberry___healthy,train/Raspberry leaf/red-raspberry-leaf_1.jpg
+Raspberry___healthy,train/Raspberry leaf/Rubus_idaeus_leaf.JPG.jpg
+Raspberry___healthy,train/Raspberry leaf/d8731a01428301a3c46a643d12c6093d.jpg
+Soybean___healthy,train/Soyabean leaf/glma4_leaf_001.jpg
+Soybean___healthy,train/Soyabean leaf/IMG_1138.jpg
+Soybean___healthy,train/Soyabean leaf/Soybean_leaves.jpg
+Soybean___healthy,train/Soyabean leaf/soybean-plant-seedling.jpg
+Soybean___healthy,train/Soyabean leaf/double-crop-soybean-leaves-Aug-19-2013_thumb.jpg
+Soybean___healthy,train/Soyabean leaf/6.8.12+Soybean+First+Trifoliate+Leaf.JPG.jpg
+Squash___Powdery_mildew,train/Squash Powdery mildew leaf/4917901551206400.jpeg.jpg
+Squash___Powdery_mildew,train/Squash Powdery mildew leaf/7-17-Powdery-mildew-on-zucchini-LINA.jpg
+Squash___Powdery_mildew,train/Squash Powdery mildew leaf/IMG_0702.jpg
+Squash___Powdery_mildew,train/Squash Powdery mildew leaf/IMG_1726.JPG.jpg
+Squash___Powdery_mildew,train/Squash Powdery mildew leaf/753654f7cda1b097ab6048c5d4b44b8a.jpg
+Squash___Powdery_mildew,train/Squash Powdery mildew leaf/_1030395.JPG.jpg
+Strawberry___healthy,train/Strawberry leaf/IMG_4696.jpg
+Strawberry___healthy,train/Strawberry leaf/giant-leaves.jpg
+Strawberry___healthy,train/Strawberry leaf/270412tglr-wild-strawberry-leaf.jpg
+Strawberry___healthy,train/Strawberry leaf/strawberryleaves-notpi.jpg
+Strawberry___healthy,train/Strawberry leaf/IMG_7107.jpg
+Strawberry___healthy,train/Strawberry leaf/Strawberry-Leaves.jpg
+Tomato___Bacterial_spot,train/Tomato leaf bacterial spot/LyraEDISServlet.jpg
+Tomato___Bacterial_spot,train/Tomato leaf bacterial spot/110608-01-8356c-lg.jpg
+Tomato___Bacterial_spot,train/Tomato leaf bacterial spot/Leaf%2Bspot%2B1000.jpg
+Tomato___Bacterial_spot,train/Tomato leaf bacterial spot/bact-spot-leaf-big.jpg
+Tomato___Bacterial_spot,train/Tomato leaf bacterial spot/bac_spot1-300x298.jpg
+Tomato___Bacterial_spot,train/Tomato leaf bacterial spot/pddl-highlights-fig-1-bact-spot.jpg
+Tomato___Early_blight,train/Tomato Early blight leaf/FS547-2-big.jpg
+Tomato___Early_blight,train/Tomato Early blight leaf/ebleafb.jpg
+Tomato___Early_blight,test/Tomato Early blight leaf/earlyblight21_.jpg
+Tomato___Early_blight,train/Tomato Early blight leaf/12July_mwnews_3-C.jpg
+Tomato___Early_blight,train/Tomato Early blight leaf/Tomato-Early-Blight-Leaves-Cornell-University.jpg
+Tomato___Early_blight,train/Tomato Early blight leaf/tomato_q1hq-early-blight-5052_zoom.jpg
+Tomato___Late_blight,train/Tomato leaf late blight/Late-Blight-on-Tomato-4JDill.jpg
+Tomato___Late_blight,train/Tomato leaf late blight/IMG_2254.JPG.jpg
+Tomato___Late_blight,train/Tomato leaf late blight/924977LateBlightLeaf.jpg
+Tomato___Late_blight,test/Tomato leaf late blight/110822-206-Tomato-blight.jpg
+Tomato___Late_blight,train/Tomato leaf late blight/Late-blight-on-a-tomato-leaf.jpg
+Tomato___Late_blight,train/Tomato leaf late blight/Fig.%2014_opta.jpg
+Tomato___Leaf_Mold,test/Tomato mold leaf/50%20Leafmold%20Top.jpg
+Tomato___Leaf_Mold,test/Tomato mold leaf/49%20Leafmold%20Bottom.jpg
+Tomato___Leaf_Mold,train/Tomato mold leaf/leaf_mold_nightshade2x500.jpg
+Tomato___Leaf_Mold,train/Tomato mold leaf/5830204360_757cd7fdfc_z.jpg
+Tomato___Leaf_Mold,train/Tomato mold leaf/leaf_mold_tomato2x1200.jpg
+Tomato___Leaf_Mold,train/Tomato mold leaf/8915974546_00664cefe3_z.jpg
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/Septoria_Leaf_Spot_of_Tomato186.jpg
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/confused-early-blight-septoria-zoom.jpg
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/tomato-blight-treatment-blight.jpg
+Tomato___Septoria_leaf_spot,test/Tomato Septoria leaf spot/636227737977191231-septoria-leaf-spot-VT.jpg
+Tomato___Septoria_leaf_spot,train/Tomato Septoria leaf spot/septoria_tomato.jpg
+Tomato___Septoria_leaf_spot,test/Tomato Septoria leaf spot/sept4disease-019.jpg
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,train/Tomato leaf yellow virus/IMG_2686.JPG.jpg
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,test/Tomato leaf yellow virus/11-40580_5.jpg
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,train/Tomato leaf yellow virus/tomato-plant-virus-tomato-yellow-leaf-curl-virus-tomato-plant-disease-mosaic-virus.jpg
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,train/Tomato leaf yellow virus/yellowing.JPG.jpg
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,train/Tomato leaf yellow virus/s-prasanth-kumar-young-scientist-awarded-presentation-2-728.jpg
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,train/Tomato leaf yellow virus/tomato-yellow-leaf-curl-virus-tomato-1.jpg
+Tomato___Tomato_mosaic_virus,train/Tomato leaf mosaic virus/tomato-mosaic-virus.jpg
+Tomato___Tomato_mosaic_virus,test/Tomato leaf mosaic virus/9511.img.jpg
+Tomato___Tomato_mosaic_virus,train/Tomato leaf mosaic virus/DSC02246.JPG.jpg
+Tomato___Tomato_mosaic_virus,test/Tomato leaf mosaic virus/toma_TMV.jpg
+Tomato___Tomato_mosaic_virus,train/Tomato leaf mosaic virus/thumb-500.jpg
+Tomato___Tomato_mosaic_virus,train/Tomato leaf mosaic virus/tomato_virus_06_zoom.jpg
+Tomato___healthy,train/Tomato leaf/fpls-08-01602-g001.jpg
+Tomato___healthy,test/Tomato leaf/2013-08-20-06.jpg
+Tomato___healthy,train/Tomato leaf/tomato-leaf-close-up.jpg
+Tomato___healthy,train/Tomato leaf/Tomato%2Bleaf.jpg
+Tomato___healthy,train/Tomato leaf/2015-09-17-01.jpg
+Tomato___healthy,train/Tomato leaf/tomato-leaves.jpg
